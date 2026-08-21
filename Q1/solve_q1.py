@@ -273,6 +273,11 @@ class Q1Model:
         self.rice_mode: dict[tuple[str, int], int] = {}
         self.combinations: list[tuple[str, int, str, int]] = []
         self._build()
+        self.profit_objective = np.asarray(self.model.objective, dtype=float).copy()
+        self.optimization_stage = "profit"
+        self.dispersion_delta: float | None = None
+        self.baseline_profit: float | None = None
+        self.profit_floor: float | None = None
 
     def _build(self) -> None:
         self._create_variables_and_objective()
@@ -479,6 +484,39 @@ class Q1Model:
                 start[self.model.names[self.rice_mode[(row["land_id"], int(row["year"]))]]] = 1.0
         return start
 
+    def configure_dispersion_minimization(self, delta: float) -> None:
+        """二阶段优化：保留至少 (1-delta) 的基准利润，再最小化种植地块次数。"""
+        if not 0 <= delta < 1:
+            raise ValueError("dispersion delta 必须满足 0 <= delta < 1")
+        path = OUTPUT_DIR / f"q1_case{self.case_number}.json"
+        if not path.exists():
+            raise FileNotFoundError(
+                f"缺少小问{self.case_number}的利润基准 JSON；请先使用 --profit-only 求解利润模型"
+            )
+        previous = json.loads(path.read_text(encoding="utf-8"))
+        baseline = float(previous["objective_profit_yuan"])
+        floor = (1.0 - delta) * baseline
+
+        profit_coefficients = {
+            index: float(coefficient)
+            for index, coefficient in enumerate(self.profit_objective)
+            if abs(coefficient) > 1e-12
+        }
+        # 原目标为“最小化负利润”，故利润不低于 floor 等价于 c^T v <= -floor。
+        self.model.add_constraint(
+            profit_coefficients,
+            upper=-floor,
+            name="profit_retention_for_dispersion",
+        )
+        self.model.objective = [0.0] * len(self.model.names)
+        for index in self.y.values():
+            self.model.objective[index] = 1.0
+
+        self.optimization_stage = "dispersion"
+        self.dispersion_delta = float(delta)
+        self.baseline_profit = baseline
+        self.profit_floor = floor
+
     def solve(
         self,
         time_limit: float,
@@ -558,6 +596,29 @@ class Q1Model:
 
         annual_rows = [{"year": year, **{name: round(value, 4) for name, value in annual[year].items()}} for year in YEARS]
         validation = self.validate(solution, plan, sales)
+        profit_value = -float(self.profit_objective @ solution)
+        dispersion_counts = defaultdict(int)
+        for row in plan:
+            dispersion_counts[(row["year"], row["season"], row["crop_id"], row["crop_name"])] += 1
+        maximum_dispersion = max(dispersion_counts.values(), default=0)
+        maximum_items = [
+            {
+                "year": year,
+                "season": season,
+                "crop_id": crop_id,
+                "crop_name": crop_name,
+                "plot_count": count,
+            }
+            for (year, season, crop_id, crop_name), count in dispersion_counts.items()
+            if count == maximum_dispersion
+        ]
+        if self.optimization_stage == "dispersion":
+            floor_slack = profit_value - float(self.profit_floor)
+            validation["profit_floor_slack_yuan"] = round(floor_slack, 4)
+            validation["profit_floor_check_pass"] = floor_slack >= -1e-3
+            validation["all_basic_checks_pass"] = bool(
+                validation["all_basic_checks_pass"] and validation["profit_floor_check_pass"]
+            )
         return {
             "case_number": self.case_number,
             "case_name": "超过预期销售量的部分滞销" if self.case_number == 1 else "超过部分按正常价格的50%销售",
@@ -565,17 +626,44 @@ class Q1Model:
             "success": bool(result.success),
             "status": int(result.status),
             "message": result.message,
-            "objective_profit_yuan": round(-float(result.fun), 4),
-            "mip_gap": None if getattr(result, "mip_gap", None) is None else float(result.mip_gap),
+            "optimization_stage": self.optimization_stage,
+            "objective_profit_yuan": round(profit_value, 4),
+            "baseline_profit_yuan": self.baseline_profit,
+            "profit_floor_yuan": self.profit_floor,
+            "dispersion_delta": self.dispersion_delta,
+            "profit_retention_ratio": (
+                None if self.baseline_profit is None else profit_value / self.baseline_profit
+            ),
+            "plot_assignment_count": int(round(sum(solution[index] for index in self.y.values()))),
+            "average_plots_per_crop_season_year": (
+                0.0 if not dispersion_counts else sum(dispersion_counts.values()) / len(dispersion_counts)
+            ),
+            "maximum_plots_for_one_crop_season_year": maximum_dispersion,
+            "maximum_dispersion_items": maximum_items,
+            "mip_gap": (
+                None
+                if self.optimization_stage == "dispersion" or result.mip_gap is None
+                else float(result.mip_gap)
+            ),
+            "dispersion_mip_gap": (
+                float(result.mip_gap)
+                if self.optimization_stage == "dispersion" and result.mip_gap is not None
+                else None
+            ),
             "best_bound_profit_yuan": (
                 None
-                if result.mip_dual_bound is None
+                if self.optimization_stage == "dispersion" or result.mip_dual_bound is None
                 else round(-float(result.mip_dual_bound), 4)
             ),
             "absolute_bound_gap_yuan": (
                 None
-                if result.mip_dual_bound is None
+                if self.optimization_stage == "dispersion" or result.mip_dual_bound is None
                 else round(-float(result.mip_dual_bound) + float(result.fun), 4)
+            ),
+            "dispersion_best_bound": (
+                float(result.mip_dual_bound)
+                if self.optimization_stage == "dispersion" and result.mip_dual_bound is not None
+                else None
             ),
             "runtime_seconds": result.runtime_seconds,
             "node_count": result.node_count,
@@ -686,9 +774,16 @@ def solve_case(
     use_warm_start: bool,
     mip_focus: int,
     threads: int,
+    dispersion_delta: float | None,
 ) -> Path:
     print(f"\n========== 求解第一问小问{case_number} ==========")
     model = Q1Model(case_number)
+    if dispersion_delta is not None:
+        model.configure_dispersion_minimization(dispersion_delta)
+        print(
+            f"二阶段分散度优化：基准利润 {model.baseline_profit:,.2f} 元；"
+            f"利润下限 {model.profit_floor:,.2f} 元；delta={dispersion_delta:.2%}"
+        )
     print(f"变量数：{len(model.model.names):,}；约束数：{len(model.model.constraint_lower):,}")
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     result = model.solve(
@@ -703,7 +798,13 @@ def solve_case(
     output_path = OUTPUT_DIR / f"q1_case{case_number}.json"
     output_path.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"小问{case_number}总利润：{output['objective_profit_yuan']:,.2f} 元")
-    if output["best_bound_profit_yuan"] is not None:
+    if output["optimization_stage"] == "dispersion":
+        print(
+            f"地块启用次数：{output['plot_assignment_count']:,}；"
+            f"分散度目标 MIP gap：{output['dispersion_mip_gap']:.6%}；"
+            f"利润保留率：{output['profit_retention_ratio']:.6%}"
+        )
+    elif output["best_bound_profit_yuan"] is not None:
         print(f"利润上界：{output['best_bound_profit_yuan']:,.2f} 元；MIP gap：{output['mip_gap']:.6%}")
     print(f"求解状态：{output['message']}")
     print(f"基础校验：{output['validation']['all_basic_checks_pass']}")
@@ -720,6 +821,8 @@ def main() -> None:
     parser.add_argument("--no-warm-start", action="store_true", help="不读取已有JSON作为Gurobi热启动")
     parser.add_argument("--mip-focus", type=int, choices=[0, 1, 2, 3], default=3, help="Gurobi求解重点；3侧重压低界")
     parser.add_argument("--threads", type=int, default=0, help="Gurobi线程数；0表示自动")
+    parser.add_argument("--dispersion-delta", type=float, default=0.01, help="利润最大允许损失比例；默认1%")
+    parser.add_argument("--profit-only", action="store_true", help="仅求最大利润，不进行二阶段分散度优化")
     args = parser.parse_args()
 
     if not INPUT.exists():
@@ -734,6 +837,7 @@ def main() -> None:
             not args.no_warm_start,
             args.mip_focus,
             args.threads,
+            None if args.profit_only else args.dispersion_delta,
         )
 
 

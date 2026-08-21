@@ -25,6 +25,7 @@ const ATTACHMENT_2 = path.join(HERE, "附件2.xlsx");
 const PROCESSED = path.join(HERE, "C题_预处理数据表_第一问修订版.xlsx");
 const OUTPUT_DIR = path.join(HERE, "Q1", "output");
 const TEMPLATE_DIR = path.join(HERE, "附件3");
+const RESULT_SUFFIX = process.env.Q1_RESULT_SUFFIX ?? "";
 
 const clean = (value) => value == null ? "" : String(value).trim();
 const number = (value) => {
@@ -394,7 +395,7 @@ async function exportCase(caseNumber) {
   const jsonPath = path.join(OUTPUT_DIR, `q1_case${caseNumber}.json`);
   const result = JSON.parse(await fs.readFile(jsonPath, "utf8"));
   const templatePath = path.join(TEMPLATE_DIR, `result1_${caseNumber}.xlsx`);
-  const outputPath = path.join(OUTPUT_DIR, `result1_${caseNumber}.xlsx`);
+  const outputPath = path.join(OUTPUT_DIR, `result1_${caseNumber}${RESULT_SUFFIX}.xlsx`);
   const workbook = await SpreadsheetFile.importXlsx(await FileBlob.load(templatePath));
 
   for (const year of Array.from({ length: 7 }, (_, i) => 2024 + i)) {
@@ -433,7 +434,7 @@ async function exportCase(caseNumber) {
 async function verifyCase(caseNumber) {
   const jsonPath = path.join(OUTPUT_DIR, `q1_case${caseNumber}.json`);
   const result = JSON.parse(await fs.readFile(jsonPath, "utf8"));
-  const outputPath = path.join(OUTPUT_DIR, `result1_${caseNumber}.xlsx`);
+  const outputPath = path.join(OUTPUT_DIR, `result1_${caseNumber}${RESULT_SUFFIX}.xlsx`);
   const workbook = await SpreadsheetFile.importXlsx(await FileBlob.load(outputPath));
   const previewDir = path.join(process.env.TEMP ?? OUTPUT_DIR, "q1_excel_verify", `case${caseNumber}`);
   await fs.mkdir(previewDir, { recursive: true });
@@ -475,15 +476,18 @@ async function verifyCase(caseNumber) {
 
 async function main() {
   const command = process.argv[2];
+  const requestedCase = process.argv[3] == null ? null : Number(process.argv[3]);
+  if (requestedCase != null && ![1, 2].includes(requestedCase)) {
+    throw new Error("可选的小问编号必须为 1 或 2");
+  }
+  const cases = requestedCase == null ? [1, 2] : [requestedCase];
   if (command === "prepare") {
     await prepareWorkbook();
   } else if (command === "export") {
     await fs.mkdir(OUTPUT_DIR, { recursive: true });
-    await exportCase(1);
-    await exportCase(2);
+    for (const caseNumber of cases) await exportCase(caseNumber);
   } else if (command === "verify") {
-    await verifyCase(1);
-    await verifyCase(2);
+    for (const caseNumber of cases) await verifyCase(caseNumber);
   } else {
     throw new Error("命令必须为 prepare、export 或 verify");
   }
