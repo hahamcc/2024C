@@ -114,6 +114,10 @@ class ModelBuilder:
                 "time_limit": time_limit,
                 "mip_rel_gap": mip_gap,
                 "presolve": True,
+                # This crop-planning formulation has many interchangeable
+                # binary patterns. Disabling symmetry detection avoids a long
+                # preprocessing stall in the bundled HiGHS runtime.
+                "mip_detect_symmetry": False,
                 "disp": True,
             },
         )
@@ -228,7 +232,7 @@ class ModelBuilder:
 
 
 class Q1Model:
-    def __init__(self, case_number: int) -> None:
+    def __init__(self, case_number: int, max_crops_override: int | None = None) -> None:
         self.case_number = case_number
         self.model = ModelBuilder()
         self.land = read_sheet("land")
@@ -250,6 +254,13 @@ class Q1Model:
             (row.land_type, row.season): int(row.max_crops_per_plot_season)
             for row in self.allowed.drop_duplicates(["land_type", "season"]).itertuples(index=False)
         }
+        if max_crops_override is not None:
+            if max_crops_override < 1:
+                raise ValueError("max_crops_override 必须为正整数")
+            self.max_crops = {
+                key: min(value, max_crops_override)
+                for key, value in self.max_crops.items()
+            }
         self.demand_info = {
             (int(row.crop_id), row.season): float(row.model_demand_jin)
             for row in self.demand.itertuples(index=False)
@@ -686,9 +697,10 @@ def solve_case(
     use_warm_start: bool,
     mip_focus: int,
     threads: int,
+    max_crops_override: int | None,
 ) -> Path:
     print(f"\n========== 求解第一问小问{case_number} ==========")
-    model = Q1Model(case_number)
+    model = Q1Model(case_number, max_crops_override=max_crops_override)
     print(f"变量数：{len(model.model.names):,}；约束数：{len(model.model.constraint_lower):,}")
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     result = model.solve(
@@ -712,15 +724,20 @@ def solve_case(
 
 
 def main() -> None:
+    global OUTPUT_DIR
     parser = argparse.ArgumentParser(description="求解2024年C题第一问的两个销售情形")
     parser.add_argument("--case", choices=["1", "2", "both"], default="both")
     parser.add_argument("--solver", choices=["gurobi", "highs"], default="gurobi")
     parser.add_argument("--time-limit", type=float, default=900.0, help="每个小问的最长求解秒数")
-    parser.add_argument("--mip-gap", type=float, default=0.001, help="允许的相对最优间隙；默认0.1%")
+    parser.add_argument("--mip-gap", type=float, default=0.001, help="允许的相对最优间隙；默认 0.1%%")
     parser.add_argument("--no-warm-start", action="store_true", help="不读取已有JSON作为Gurobi热启动")
     parser.add_argument("--mip-focus", type=int, choices=[0, 1, 2, 3], default=3, help="Gurobi求解重点；3侧重压低界")
     parser.add_argument("--threads", type=int, default=0, help="Gurobi线程数；0表示自动")
+    parser.add_argument("--max-crops", type=int, choices=[1, 2, 3], help="覆盖每地块每季最大作物种数；水浇地题面单作季仍保持1")
+    parser.add_argument("--output-dir", type=Path, default=OUTPUT_DIR, help="JSON 与求解日志输出目录")
     args = parser.parse_args()
+
+    OUTPUT_DIR = args.output_dir
 
     if not INPUT.exists():
         raise FileNotFoundError(f"缺少预处理工作簿：{INPUT}；请先运行 q1_workbook.mjs prepare")
@@ -734,6 +751,7 @@ def main() -> None:
             not args.no_warm_start,
             args.mip_focus,
             args.threads,
+            args.max_crops,
         )
 
 
