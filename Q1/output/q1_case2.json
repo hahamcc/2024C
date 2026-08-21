@@ -1,0 +1,8539 @@
+{
+  "case_number": 2,
+  "case_name": "超过部分按正常价格的50%销售",
+  "solver": "Gurobi 13.0（分支切割）",
+  "success": true,
+  "status": 2,
+  "message": "已达到设定的相对最优间隙 0.1000%",
+  "objective_profit_yuan": 63461300.7664,
+  "mip_gap": 0.0009591990137917382,
+  "best_bound_profit_yuan": 63522172.7835,
+  "absolute_bound_gap_yuan": 60872.0171,
+  "runtime_seconds": 33.29699993133545,
+  "node_count": 1.0,
+  "solution_count": 2,
+  "plan": [
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 80.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "A2",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 38.636364
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "A2",
+      "land_type": "平旱地",
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "area_mu": 16.363636
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "A3",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "A4",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 72.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 52.75
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "area_mu": 15.25
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "A6",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 55.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B1",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 53.512658
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B1",
+      "land_type": "梯田",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 6.487342
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B10",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 25.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B11",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 60.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B12",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 45.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B13",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B14",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 7.825
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B14",
+      "land_type": "梯田",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 12.175
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B2",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 46.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B3",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 22.825
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B3",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 17.175
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B4",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 28.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B5",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 25.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 77.4
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 8.6
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 17.894737
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 37.105263
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B8",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 11.505144
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B8",
+      "land_type": "梯田",
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "area_mu": 32.494856
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "B9",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 50.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "C1",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 1.5
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "C1",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 13.5
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "C2",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 13.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "C3",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "C4",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 18.0
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "C5",
+      "land_type": "山坡地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 4.888889
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "C5",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 22.111111
+    },
+    {
+      "year": 2024,
+      "season": "单季",
+      "land_id": "C6",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 5.36
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 9.64
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 12.0
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第一季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "area_mu": 12.0
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 32,
+      "crop_name": "空心菜",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2024,
+      "season": "第二季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 67.42
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 12.58
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "A2",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 55.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "A3",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "A4",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 51.05
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "A4",
+      "land_type": "平旱地",
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "area_mu": 20.95
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 51.636364
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "area_mu": 16.363636
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "A6",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 46.163636
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "A6",
+      "land_type": "平旱地",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 8.836364
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B1",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 60.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B10",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 25.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B11",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 60.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B12",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 12.528182
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B12",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 32.471818
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B13",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B14",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B2",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 46.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B3",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 40.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B4",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 28.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B5",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 25.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 86.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 5.5
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 49.5
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B8",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 44.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B9",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 40.552632
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "B9",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 9.447368
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "C1",
+      "land_type": "山坡地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "C2",
+      "land_type": "山坡地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 13.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "C3",
+      "land_type": "山坡地",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 8.684211
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "C3",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 6.315789
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "C4",
+      "land_type": "山坡地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 1.8
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "C4",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 16.2
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "C5",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 27.0
+    },
+    {
+      "year": 2025,
+      "season": "单季",
+      "land_id": "C6",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 9.64
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 5.36
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 1.2
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 10.8
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 19.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 2.4
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第一季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "area_mu": 12.0
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2025,
+      "season": "第二季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 68.3
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "area_mu": 11.7
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "A2",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 38.636364
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "A2",
+      "land_type": "平旱地",
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "area_mu": 16.363636
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "A3",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "A4",
+      "land_type": "平旱地",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 53.4
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "A4",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 18.6
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 68.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "A6",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 55.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B1",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 60.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B10",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 25.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B11",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B11",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 54.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B12",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 45.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B13",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B14",
+      "land_type": "梯田",
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B2",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 46.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B3",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 35.052632
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B3",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 4.947368
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B4",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 28.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B5",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 25.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 8.6
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 77.4
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 39.294737
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 15.705263
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B8",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 29.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B8",
+      "land_type": "梯田",
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "B9",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 50.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "C1",
+      "land_type": "山坡地",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 5.573407
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "C1",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 9.426593
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "C2",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 13.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "C3",
+      "land_type": "山坡地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 8.666667
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "C3",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 6.333333
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "C4",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 18.0
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "C5",
+      "land_type": "山坡地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 4.570707
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "C5",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 22.429293
+    },
+    {
+      "year": 2026,
+      "season": "单季",
+      "land_id": "C6",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 3.28
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 6.72
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 10.8
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 1.2
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第一季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "area_mu": 12.0
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2026,
+      "season": "第二季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 60.75
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "area_mu": 19.25
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "A2",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 55.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "A3",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "A4",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 72.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 56.3
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "area_mu": 11.7
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "A6",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 55.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B1",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B1",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 54.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B10",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 2.5
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B10",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 22.5
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B11",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 60.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B12",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 40.052632
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B12",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 4.947368
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B13",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B14",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 18.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B14",
+      "land_type": "梯田",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 2.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B2",
+      "land_type": "梯田",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 46.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B3",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 30.526316
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B3",
+      "land_type": "梯田",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 9.473684
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B4",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 28.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B5",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 22.5
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B5",
+      "land_type": "梯田",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 2.5
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 73.447257
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 12.552743
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 55.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B8",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 11.605263
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B8",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 32.394737
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B9",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 27.5
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "B9",
+      "land_type": "梯田",
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "area_mu": 22.5
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "C1",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "C2",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 13.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "C3",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "C4",
+      "land_type": "山坡地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 4.888889
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "C4",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 13.111111
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "C5",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 27.0
+    },
+    {
+      "year": 2027,
+      "season": "单季",
+      "land_id": "C6",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 5.36
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 9.64
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 12.0
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第一季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "area_mu": 12.0
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2027,
+      "season": "第二季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 32,
+      "crop_name": "空心菜",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 11.4
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 68.6
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "A2",
+      "land_type": "平旱地",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 55.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "A3",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "A4",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 60.3
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "A4",
+      "land_type": "平旱地",
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "area_mu": 11.7
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 42.75
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "area_mu": 25.25
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "A6",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 55.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B1",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 60.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B10",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 25.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B11",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 18.25
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B11",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 41.75
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B12",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 45.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B13",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B14",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B2",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 46.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B3",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 40.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B4",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 28.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B5",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 25.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 12.105263
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 73.894737
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 13.157895
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 41.842105
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B8",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 44.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B9",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 45.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "B9",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 5.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "C1",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "C2",
+      "land_type": "山坡地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 1.666667
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "C2",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 11.333333
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "C3",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "C4",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 18.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "C5",
+      "land_type": "山坡地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 27.0
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "C6",
+      "land_type": "山坡地",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 8.684211
+    },
+    {
+      "year": 2028,
+      "season": "单季",
+      "land_id": "C6",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 11.315789
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 9.64
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 5.36
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 8.68
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 1.32
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 3.64
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 6.36
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 1.2
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 10.8
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第一季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "area_mu": 12.0
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2028,
+      "season": "第二季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 80.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "A2",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 55.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "A3",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 23.3
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "A3",
+      "land_type": "平旱地",
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "area_mu": 11.7
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "A4",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 72.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 53.4
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 14.6
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "A6",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 38.636364
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "A6",
+      "land_type": "平旱地",
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "area_mu": 16.363636
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B1",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 33.494737
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B1",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 26.505263
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B10",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 25.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B11",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 47.052632
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B11",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 12.947368
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B12",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 45.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B13",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B14",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 18.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B14",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 2.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B2",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 46.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B3",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 40.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B4",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 28.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B5",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 25.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 76.993301
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 9.006699
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B8",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 39.6
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B8",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 4.4
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "B9",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 50.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "C1",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "C2",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 13.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "C3",
+      "land_type": "山坡地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 8.666667
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "C3",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 6.333333
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "C4",
+      "land_type": "山坡地",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 13.145303
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "C4",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 4.854697
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "C5",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 27.0
+    },
+    {
+      "year": 2029,
+      "season": "单季",
+      "land_id": "C6",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 6.36
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 3.64
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 10.8
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 1.2
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第一季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "area_mu": 12.0
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.3
+    },
+    {
+      "year": 2029,
+      "season": "第二季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 63.636364
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "A1",
+      "land_type": "平旱地",
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "area_mu": 16.363636
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "A2",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 43.3
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "A2",
+      "land_type": "平旱地",
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "area_mu": 11.7
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "A3",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "A4",
+      "land_type": "平旱地",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 7.25
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "A4",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 64.75
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "A5",
+      "land_type": "平旱地",
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "area_mu": 68.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "A6",
+      "land_type": "平旱地",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 55.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B1",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 54.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B1",
+      "land_type": "梯田",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B10",
+      "land_type": "梯田",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 25.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B11",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 60.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B12",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 40.333333
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B12",
+      "land_type": "梯田",
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "area_mu": 4.666667
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B13",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 35.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B14",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 18.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B14",
+      "land_type": "梯田",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 2.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B2",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 41.4
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B2",
+      "land_type": "梯田",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 4.6
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B3",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 36.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B3",
+      "land_type": "梯田",
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "area_mu": 4.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B4",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 13.494737
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B4",
+      "land_type": "梯田",
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "area_mu": 14.505263
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B5",
+      "land_type": "梯田",
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "area_mu": 19.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B5",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "area_mu": 67.385965
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B6",
+      "land_type": "梯田",
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "area_mu": 18.614035
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B7",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 55.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B8",
+      "land_type": "梯田",
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "area_mu": 44.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B9",
+      "land_type": "梯田",
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "area_mu": 14.593301
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "B9",
+      "land_type": "梯田",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 35.406699
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "C1",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 1.5
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "C1",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 13.5
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "C2",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 13.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "C3",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "C4",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 18.0
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "C5",
+      "land_type": "山坡地",
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "area_mu": 2.7
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "C5",
+      "land_type": "山坡地",
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "area_mu": 24.3
+    },
+    {
+      "year": 2030,
+      "season": "单季",
+      "land_id": "C6",
+      "land_type": "山坡地",
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 5.36
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 9.64
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 12.0
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第一季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "D1",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 15.0
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "D2",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "D3",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 14.0
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "D4",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 6.0
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "D5",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 10.0
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "D6",
+      "land_type": "水浇地",
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "area_mu": 12.0
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "D7",
+      "land_type": "水浇地",
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "area_mu": 22.0
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "D8",
+      "land_type": "水浇地",
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "area_mu": 20.0
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E1",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E10",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E11",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E12",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E13",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E14",
+      "land_type": "普通大棚",
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E15",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E16",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E2",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E3",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E4",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E5",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E6",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E7",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E8",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "E9",
+      "land_type": "普通大棚",
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "F1",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "F2",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "F3",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    },
+    {
+      "year": 2030,
+      "season": "第二季",
+      "land_id": "F4",
+      "land_type": "智慧大棚",
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "area_mu": 0.6
+    }
+  ],
+  "sales": [
+    {
+      "year": 2024,
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "season": "单季",
+      "demand_jin": 21850.0,
+      "production_jin": 58140.0,
+      "normal_sales_jin": 21850.0,
+      "surplus_jin": 36290.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 299962.5,
+      "cost_yuan": 48960.0,
+      "profit_yuan": 251002.5
+    },
+    {
+      "year": 2024,
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "season": "单季",
+      "demand_jin": 22400.0,
+      "production_jin": 23602.8101,
+      "normal_sales_jin": 22400.0,
+      "surplus_jin": 1202.8101,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 189761.5918,
+      "cost_yuan": 21739.4304,
+      "profit_yuan": 168022.1614
+    },
+    {
+      "year": 2024,
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "season": "单季",
+      "demand_jin": 33040.0,
+      "production_jin": 33040.0,
+      "normal_sales_jin": 33040.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 231280.0,
+      "cost_yuan": 33211.1111,
+      "profit_yuan": 198068.8889
+    },
+    {
+      "year": 2024,
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "season": "单季",
+      "demand_jin": 9875.0,
+      "production_jin": 9875.0,
+      "normal_sales_jin": 9875.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 66656.25,
+      "cost_yuan": 9095.5696,
+      "profit_yuan": 57560.6804
+    },
+    {
+      "year": 2024,
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "season": "单季",
+      "demand_jin": 170840.0,
+      "production_jin": 170840.0,
+      "normal_sales_jin": 170840.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 597940.0,
+      "cost_yuan": 98534.9282,
+      "profit_yuan": 499405.0718
+    },
+    {
+      "year": 2024,
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "season": "单季",
+      "demand_jin": 132750.0,
+      "production_jin": 132750.0,
+      "normal_sales_jin": 132750.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 398250.0,
+      "cost_yuan": 66375.0,
+      "profit_yuan": 331875.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "season": "单季",
+      "demand_jin": 71400.0,
+      "production_jin": 71400.0,
+      "normal_sales_jin": 71400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 481950.0,
+      "cost_yuan": 67642.1053,
+      "profit_yuan": 414307.8947
+    },
+    {
+      "year": 2024,
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "season": "单季",
+      "demand_jin": 30000.0,
+      "production_jin": 30000.0,
+      "normal_sales_jin": 30000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 180000.0,
+      "cost_yuan": 20000.0,
+      "profit_yuan": 160000.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "season": "单季",
+      "demand_jin": 12500.0,
+      "production_jin": 12500.0,
+      "normal_sales_jin": 12500.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 93750.0,
+      "cost_yuan": 9243.0,
+      "profit_yuan": 84507.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "season": "单季",
+      "demand_jin": 1500.0,
+      "production_jin": 10907.1637,
+      "normal_sales_jin": 1500.0,
+      "surplus_jin": 9407.1637,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 248143.2749,
+      "cost_yuan": 37525.731,
+      "profit_yuan": 210617.5439
+    },
+    {
+      "year": 2024,
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "season": "单季",
+      "demand_jin": 35100.0,
+      "production_jin": 45750.0,
+      "normal_sales_jin": 35100.0,
+      "surplus_jin": 10650.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 60637.5,
+      "cost_yuan": 15250.0,
+      "profit_yuan": 45387.5
+    },
+    {
+      "year": 2024,
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "season": "单季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 32727.2727,
+      "profit_yuan": 84272.7273
+    },
+    {
+      "year": 2024,
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "season": "单季",
+      "demand_jin": 14000.0,
+      "production_jin": 12997.9426,
+      "normal_sales_jin": 12997.9426,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 71488.6842,
+      "cost_yuan": 12997.9426,
+      "profit_yuan": 58490.7416
+    },
+    {
+      "year": 2024,
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "season": "第一季",
+      "demand_jin": 18240.0,
+      "production_jin": 18240.0,
+      "normal_sales_jin": 18240.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 145920.0,
+      "cost_yuan": 12160.0,
+      "profit_yuan": 133760.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "season": "第一季",
+      "demand_jin": 43200.0,
+      "production_jin": 9600.0,
+      "normal_sales_jin": 9600.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 52800.0,
+      "cost_yuan": 2880.0,
+      "profit_yuan": 49920.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "season": "第二季",
+      "demand_jin": 2160.0,
+      "production_jin": 2160.0,
+      "normal_sales_jin": 2160.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 14256.0,
+      "cost_yuan": 792.0,
+      "profit_yuan": 13464.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第一季",
+      "demand_jin": 9000.0,
+      "production_jin": 1396680.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 1387680.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 4919880.0,
+      "cost_yuan": 336256.0,
+      "profit_yuan": 4583624.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第二季",
+      "demand_jin": 4050.0,
+      "production_jin": 24300.0,
+      "normal_sales_jin": 4050.0,
+      "surplus_jin": 20250.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 119070.0,
+      "cost_yuan": 6930.0,
+      "profit_yuan": 112140.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 32,
+      "crop_name": "空心菜",
+      "season": "第二季",
+      "demand_jin": 1800.0,
+      "production_jin": 3300.0,
+      "normal_sales_jin": 1800.0,
+      "surplus_jin": 1500.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 13770.0,
+      "cost_yuan": 1650.0,
+      "profit_yuan": 12120.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "season": "第二季",
+      "demand_jin": 150000.0,
+      "production_jin": 150000.0,
+      "normal_sales_jin": 150000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 375000.0,
+      "cost_yuan": 60000.0,
+      "profit_yuan": 315000.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "season": "第二季",
+      "demand_jin": 100000.0,
+      "production_jin": 268000.0,
+      "normal_sales_jin": 100000.0,
+      "surplus_jin": 168000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 460000.0,
+      "cost_yuan": 33500.0,
+      "profit_yuan": 426500.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "season": "第二季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 6000.0,
+      "profit_yuan": 111000.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "season": "第二季",
+      "demand_jin": 9000.0,
+      "production_jin": 39000.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 30000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 1380000.0,
+      "cost_yuan": 23400.0,
+      "profit_yuan": 1356600.0
+    },
+    {
+      "year": 2024,
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "season": "第二季",
+      "demand_jin": 18000.0,
+      "production_jin": 18000.0,
+      "normal_sales_jin": 18000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 288000.0,
+      "cost_yuan": 18000.0,
+      "profit_yuan": 270000.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "season": "单季",
+      "demand_jin": 21850.0,
+      "production_jin": 114485.0,
+      "normal_sales_jin": 21850.0,
+      "surplus_jin": 92635.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 511256.25,
+      "cost_yuan": 94989.0526,
+      "profit_yuan": 416267.1974
+    },
+    {
+      "year": 2025,
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "season": "单季",
+      "demand_jin": 22400.0,
+      "production_jin": 22400.0,
+      "normal_sales_jin": 22400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 184800.0,
+      "cost_yuan": 20631.5789,
+      "profit_yuan": 164168.4211
+    },
+    {
+      "year": 2025,
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "season": "单季",
+      "demand_jin": 33040.0,
+      "production_jin": 33040.0,
+      "normal_sales_jin": 33040.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 231280.0,
+      "cost_yuan": 34083.0,
+      "profit_yuan": 197197.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "season": "单季",
+      "demand_jin": 9875.0,
+      "production_jin": 10125.0,
+      "normal_sales_jin": 9875.0,
+      "surplus_jin": 250.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 67500.0,
+      "cost_yuan": 9450.0,
+      "profit_yuan": 58050.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "season": "单季",
+      "demand_jin": 170840.0,
+      "production_jin": 170840.0,
+      "normal_sales_jin": 170840.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 597940.0,
+      "cost_yuan": 98010.0,
+      "profit_yuan": 499930.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "season": "单季",
+      "demand_jin": 132750.0,
+      "production_jin": 132750.0,
+      "normal_sales_jin": 132750.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 398250.0,
+      "cost_yuan": 68525.0,
+      "profit_yuan": 329725.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "season": "单季",
+      "demand_jin": 71400.0,
+      "production_jin": 70880.7091,
+      "normal_sales_jin": 70880.7091,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 478444.7864,
+      "cost_yuan": 67150.1455,
+      "profit_yuan": 411294.6409
+    },
+    {
+      "year": 2025,
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "season": "单季",
+      "demand_jin": 30000.0,
+      "production_jin": 30000.0,
+      "normal_sales_jin": 30000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 180000.0,
+      "cost_yuan": 19996.9569,
+      "profit_yuan": 160003.0431
+    },
+    {
+      "year": 2025,
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "season": "单季",
+      "demand_jin": 12500.0,
+      "production_jin": 12500.0,
+      "normal_sales_jin": 12500.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 93750.0,
+      "cost_yuan": 9473.6842,
+      "profit_yuan": 84276.3158
+    },
+    {
+      "year": 2025,
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "season": "单季",
+      "demand_jin": 1500.0,
+      "production_jin": 1620.0,
+      "normal_sales_jin": 1500.0,
+      "surplus_jin": 120.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 62400.0,
+      "cost_yuan": 5670.0,
+      "profit_yuan": 56730.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "season": "单季",
+      "demand_jin": 35100.0,
+      "production_jin": 62850.0,
+      "normal_sales_jin": 35100.0,
+      "surplus_jin": 27750.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 73462.5,
+      "cost_yuan": 20950.0,
+      "profit_yuan": 52512.5
+    },
+    {
+      "year": 2025,
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "season": "单季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 32727.2727,
+      "profit_yuan": 84272.7273
+    },
+    {
+      "year": 2025,
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "season": "第一季",
+      "demand_jin": 18240.0,
+      "production_jin": 246720.0,
+      "normal_sales_jin": 18240.0,
+      "surplus_jin": 228480.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 1059840.0,
+      "cost_yuan": 164480.0,
+      "profit_yuan": 895360.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "season": "第二季",
+      "demand_jin": 18240.0,
+      "production_jin": 2880.0,
+      "normal_sales_jin": 2880.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 27648.0,
+      "cost_yuan": 2376.0,
+      "profit_yuan": 25272.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "season": "第一季",
+      "demand_jin": 13440.0,
+      "production_jin": 13440.0,
+      "normal_sales_jin": 13440.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 90720.0,
+      "cost_yuan": 6720.0,
+      "profit_yuan": 84000.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "season": "第一季",
+      "demand_jin": 3240.0,
+      "production_jin": 3240.0,
+      "normal_sales_jin": 3240.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 21060.0,
+      "cost_yuan": 2160.0,
+      "profit_yuan": 18900.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "season": "第一季",
+      "demand_jin": 43200.0,
+      "production_jin": 14400.0,
+      "normal_sales_jin": 14400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 79200.0,
+      "cost_yuan": 4320.0,
+      "profit_yuan": 74880.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第一季",
+      "demand_jin": 9000.0,
+      "production_jin": 376920.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 367920.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 1350720.0,
+      "cost_yuan": 90564.0,
+      "profit_yuan": 1260156.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第二季",
+      "demand_jin": 4050.0,
+      "production_jin": 20250.0,
+      "normal_sales_jin": 4050.0,
+      "surplus_jin": 16200.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 102060.0,
+      "cost_yuan": 5775.0,
+      "profit_yuan": 96285.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "season": "第二季",
+      "demand_jin": 150000.0,
+      "production_jin": 150000.0,
+      "normal_sales_jin": 150000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 375000.0,
+      "cost_yuan": 60000.0,
+      "profit_yuan": 315000.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "season": "第二季",
+      "demand_jin": 100000.0,
+      "production_jin": 268000.0,
+      "normal_sales_jin": 100000.0,
+      "surplus_jin": 168000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 460000.0,
+      "cost_yuan": 33500.0,
+      "profit_yuan": 426500.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "season": "第二季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 6000.0,
+      "profit_yuan": 111000.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "season": "第二季",
+      "demand_jin": 9000.0,
+      "production_jin": 39000.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 30000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 1380000.0,
+      "cost_yuan": 23400.0,
+      "profit_yuan": 1356600.0
+    },
+    {
+      "year": 2025,
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "season": "第二季",
+      "demand_jin": 18000.0,
+      "production_jin": 18000.0,
+      "normal_sales_jin": 18000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 288000.0,
+      "cost_yuan": 18000.0,
+      "profit_yuan": 270000.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "season": "单季",
+      "demand_jin": 21850.0,
+      "production_jin": 93225.0,
+      "normal_sales_jin": 21850.0,
+      "surplus_jin": 71375.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 431531.25,
+      "cost_yuan": 77381.0526,
+      "profit_yuan": 354150.1974
+    },
+    {
+      "year": 2026,
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "season": "单季",
+      "demand_jin": 22400.0,
+      "production_jin": 22400.0,
+      "normal_sales_jin": 22400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 184800.0,
+      "cost_yuan": 20631.5789,
+      "profit_yuan": 164168.4211
+    },
+    {
+      "year": 2026,
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "season": "单季",
+      "demand_jin": 33040.0,
+      "production_jin": 33040.0,
+      "normal_sales_jin": 33040.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 231280.0,
+      "cost_yuan": 33343.3333,
+      "profit_yuan": 197936.6667
+    },
+    {
+      "year": 2026,
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "season": "单季",
+      "demand_jin": 9875.0,
+      "production_jin": 9875.0,
+      "normal_sales_jin": 9875.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 66656.25,
+      "cost_yuan": 9216.6667,
+      "profit_yuan": 57439.5833
+    },
+    {
+      "year": 2026,
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "season": "单季",
+      "demand_jin": 170840.0,
+      "production_jin": 170840.0,
+      "normal_sales_jin": 170840.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 597940.0,
+      "cost_yuan": 99537.6316,
+      "profit_yuan": 498402.3684
+    },
+    {
+      "year": 2026,
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "season": "单季",
+      "demand_jin": 132750.0,
+      "production_jin": 132750.0,
+      "normal_sales_jin": 132750.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 398250.0,
+      "cost_yuan": 66603.5354,
+      "profit_yuan": 331646.4646
+    },
+    {
+      "year": 2026,
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "season": "单季",
+      "demand_jin": 71400.0,
+      "production_jin": 71212.0,
+      "normal_sales_jin": 71212.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 480681.0,
+      "cost_yuan": 67464.0,
+      "profit_yuan": 413217.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "season": "单季",
+      "demand_jin": 30000.0,
+      "production_jin": 30000.0,
+      "normal_sales_jin": 30000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 180000.0,
+      "cost_yuan": 20111.4681,
+      "profit_yuan": 159888.5319
+    },
+    {
+      "year": 2026,
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "season": "单季",
+      "demand_jin": 12500.0,
+      "production_jin": 19202.6316,
+      "normal_sales_jin": 12500.0,
+      "surplus_jin": 6702.6316,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 118884.8684,
+      "cost_yuan": 14553.5734,
+      "profit_yuan": 104331.295
+    },
+    {
+      "year": 2026,
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "season": "单季",
+      "demand_jin": 1500.0,
+      "production_jin": 2242.9293,
+      "normal_sales_jin": 1500.0,
+      "surplus_jin": 742.9293,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 74858.5859,
+      "cost_yuan": 7850.2525,
+      "profit_yuan": 67008.3333
+    },
+    {
+      "year": 2026,
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "season": "单季",
+      "demand_jin": 35100.0,
+      "production_jin": 35100.0,
+      "normal_sales_jin": 35100.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 52650.0,
+      "cost_yuan": 11700.0,
+      "profit_yuan": 40950.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "season": "单季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 32727.2727,
+      "profit_yuan": 84272.7273
+    },
+    {
+      "year": 2026,
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "season": "单季",
+      "demand_jin": 14000.0,
+      "production_jin": 14000.0,
+      "normal_sales_jin": 14000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 77000.0,
+      "cost_yuan": 14000.0,
+      "profit_yuan": 63000.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "season": "第一季",
+      "demand_jin": 18240.0,
+      "production_jin": 51960.0,
+      "normal_sales_jin": 18240.0,
+      "surplus_jin": 33720.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 280800.0,
+      "cost_yuan": 34640.0,
+      "profit_yuan": 246160.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "season": "第二季",
+      "demand_jin": 18240.0,
+      "production_jin": 2880.0,
+      "normal_sales_jin": 2880.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 27648.0,
+      "cost_yuan": 2376.0,
+      "profit_yuan": 25272.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "season": "第一季",
+      "demand_jin": 13440.0,
+      "production_jin": 13440.0,
+      "normal_sales_jin": 13440.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 90720.0,
+      "cost_yuan": 6720.0,
+      "profit_yuan": 84000.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "season": "第一季",
+      "demand_jin": 3240.0,
+      "production_jin": 3240.0,
+      "normal_sales_jin": 3240.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 21060.0,
+      "cost_yuan": 2160.0,
+      "profit_yuan": 18900.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "season": "第一季",
+      "demand_jin": 43200.0,
+      "production_jin": 19200.0,
+      "normal_sales_jin": 19200.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 105600.0,
+      "cost_yuan": 5760.0,
+      "profit_yuan": 99840.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第一季",
+      "demand_jin": 9000.0,
+      "production_jin": 1148400.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 1139400.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 4050900.0,
+      "cost_yuan": 276780.0,
+      "profit_yuan": 3774120.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第二季",
+      "demand_jin": 4050.0,
+      "production_jin": 20250.0,
+      "normal_sales_jin": 4050.0,
+      "surplus_jin": 16200.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 102060.0,
+      "cost_yuan": 5775.0,
+      "profit_yuan": 96285.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "season": "第二季",
+      "demand_jin": 150000.0,
+      "production_jin": 150000.0,
+      "normal_sales_jin": 150000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 375000.0,
+      "cost_yuan": 60000.0,
+      "profit_yuan": 315000.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "season": "第二季",
+      "demand_jin": 100000.0,
+      "production_jin": 268000.0,
+      "normal_sales_jin": 100000.0,
+      "surplus_jin": 168000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 460000.0,
+      "cost_yuan": 33500.0,
+      "profit_yuan": 426500.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "season": "第二季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 6000.0,
+      "profit_yuan": 111000.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "season": "第二季",
+      "demand_jin": 9000.0,
+      "production_jin": 39000.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 30000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 1380000.0,
+      "cost_yuan": 23400.0,
+      "profit_yuan": 1356600.0
+    },
+    {
+      "year": 2026,
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "season": "第二季",
+      "demand_jin": 18000.0,
+      "production_jin": 18000.0,
+      "normal_sales_jin": 18000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 288000.0,
+      "cost_yuan": 18000.0,
+      "profit_yuan": 270000.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "season": "单季",
+      "demand_jin": 21850.0,
+      "production_jin": 56762.4473,
+      "normal_sales_jin": 21850.0,
+      "surplus_jin": 34912.4473,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 294796.6772,
+      "cost_yuan": 47799.9556,
+      "profit_yuan": 246996.7216
+    },
+    {
+      "year": 2027,
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "season": "单季",
+      "demand_jin": 22400.0,
+      "production_jin": 22400.0,
+      "normal_sales_jin": 22400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 184800.0,
+      "cost_yuan": 20631.5789,
+      "profit_yuan": 164168.4211
+    },
+    {
+      "year": 2027,
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "season": "单季",
+      "demand_jin": 33040.0,
+      "production_jin": 33040.0,
+      "normal_sales_jin": 33040.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 231280.0,
+      "cost_yuan": 33211.1111,
+      "profit_yuan": 198068.8889
+    },
+    {
+      "year": 2027,
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "season": "单季",
+      "demand_jin": 9875.0,
+      "production_jin": 9875.0,
+      "normal_sales_jin": 9875.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 66656.25,
+      "cost_yuan": 8982.3488,
+      "profit_yuan": 57673.9012
+    },
+    {
+      "year": 2027,
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "season": "单季",
+      "demand_jin": 170840.0,
+      "production_jin": 170840.0,
+      "normal_sales_jin": 170840.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 597940.0,
+      "cost_yuan": 98519.2105,
+      "profit_yuan": 499420.7895
+    },
+    {
+      "year": 2027,
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "season": "单季",
+      "demand_jin": 132750.0,
+      "production_jin": 132750.0,
+      "normal_sales_jin": 132750.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 398250.0,
+      "cost_yuan": 66375.0,
+      "profit_yuan": 331875.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "season": "单季",
+      "demand_jin": 71400.0,
+      "production_jin": 71400.0,
+      "normal_sales_jin": 71400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 481950.0,
+      "cost_yuan": 67642.1053,
+      "profit_yuan": 414307.8947
+    },
+    {
+      "year": 2027,
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "season": "单季",
+      "demand_jin": 30000.0,
+      "production_jin": 30000.0,
+      "normal_sales_jin": 30000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 180000.0,
+      "cost_yuan": 20000.0,
+      "profit_yuan": 160000.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "season": "单季",
+      "demand_jin": 12500.0,
+      "production_jin": 12825.0,
+      "normal_sales_jin": 12500.0,
+      "surplus_jin": 325.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 94968.75,
+      "cost_yuan": 9720.0,
+      "profit_yuan": 85248.75
+    },
+    {
+      "year": 2027,
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "season": "单季",
+      "demand_jin": 1500.0,
+      "production_jin": 12597.2368,
+      "normal_sales_jin": 1500.0,
+      "surplus_jin": 11097.2368,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 281944.7368,
+      "cost_yuan": 43040.7895,
+      "profit_yuan": 238903.9474
+    },
+    {
+      "year": 2027,
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "season": "单季",
+      "demand_jin": 35100.0,
+      "production_jin": 35100.0,
+      "normal_sales_jin": 35100.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 52650.0,
+      "cost_yuan": 11700.0,
+      "profit_yuan": 40950.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "season": "单季",
+      "demand_jin": 36000.0,
+      "production_jin": 42350.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 6350.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 127318.75,
+      "cost_yuan": 38500.0,
+      "profit_yuan": 88818.75
+    },
+    {
+      "year": 2027,
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "season": "单季",
+      "demand_jin": 14000.0,
+      "production_jin": 9000.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 49500.0,
+      "cost_yuan": 9000.0,
+      "profit_yuan": 40500.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "season": "第一季",
+      "demand_jin": 18240.0,
+      "production_jin": 18240.0,
+      "normal_sales_jin": 18240.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 145920.0,
+      "cost_yuan": 12160.0,
+      "profit_yuan": 133760.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "season": "第一季",
+      "demand_jin": 43200.0,
+      "production_jin": 9600.0,
+      "normal_sales_jin": 9600.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 52800.0,
+      "cost_yuan": 2880.0,
+      "profit_yuan": 49920.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "season": "第二季",
+      "demand_jin": 2160.0,
+      "production_jin": 2160.0,
+      "normal_sales_jin": 2160.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 14256.0,
+      "cost_yuan": 792.0,
+      "profit_yuan": 13464.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第一季",
+      "demand_jin": 9000.0,
+      "production_jin": 1396680.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 1387680.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 4919880.0,
+      "cost_yuan": 336256.0,
+      "profit_yuan": 4583624.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第二季",
+      "demand_jin": 4050.0,
+      "production_jin": 24300.0,
+      "normal_sales_jin": 4050.0,
+      "surplus_jin": 20250.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 119070.0,
+      "cost_yuan": 6930.0,
+      "profit_yuan": 112140.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 32,
+      "crop_name": "空心菜",
+      "season": "第二季",
+      "demand_jin": 1800.0,
+      "production_jin": 3300.0,
+      "normal_sales_jin": 1800.0,
+      "surplus_jin": 1500.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 13770.0,
+      "cost_yuan": 1650.0,
+      "profit_yuan": 12120.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "season": "第二季",
+      "demand_jin": 150000.0,
+      "production_jin": 150000.0,
+      "normal_sales_jin": 150000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 375000.0,
+      "cost_yuan": 60000.0,
+      "profit_yuan": 315000.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "season": "第二季",
+      "demand_jin": 100000.0,
+      "production_jin": 268000.0,
+      "normal_sales_jin": 100000.0,
+      "surplus_jin": 168000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 460000.0,
+      "cost_yuan": 33500.0,
+      "profit_yuan": 426500.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "season": "第二季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 6000.0,
+      "profit_yuan": 111000.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "season": "第二季",
+      "demand_jin": 9000.0,
+      "production_jin": 39000.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 30000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 1380000.0,
+      "cost_yuan": 23400.0,
+      "profit_yuan": 1356600.0
+    },
+    {
+      "year": 2027,
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "season": "第二季",
+      "demand_jin": 18000.0,
+      "production_jin": 18000.0,
+      "normal_sales_jin": 18000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 288000.0,
+      "cost_yuan": 18000.0,
+      "profit_yuan": 270000.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "season": "单季",
+      "demand_jin": 21850.0,
+      "production_jin": 119725.0,
+      "normal_sales_jin": 21850.0,
+      "surplus_jin": 97875.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 530906.25,
+      "cost_yuan": 99423.1579,
+      "profit_yuan": 431483.0921
+    },
+    {
+      "year": 2028,
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "season": "单季",
+      "demand_jin": 22400.0,
+      "production_jin": 22400.0,
+      "normal_sales_jin": 22400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 184800.0,
+      "cost_yuan": 20631.5789,
+      "profit_yuan": 164168.4211
+    },
+    {
+      "year": 2028,
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "season": "单季",
+      "demand_jin": 33040.0,
+      "production_jin": 33040.0,
+      "normal_sales_jin": 33040.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 231280.0,
+      "cost_yuan": 34043.3333,
+      "profit_yuan": 197236.6667
+    },
+    {
+      "year": 2028,
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "season": "单季",
+      "demand_jin": 9875.0,
+      "production_jin": 9875.0,
+      "normal_sales_jin": 9875.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 66656.25,
+      "cost_yuan": 9216.6667,
+      "profit_yuan": 57439.5833
+    },
+    {
+      "year": 2028,
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "season": "单季",
+      "demand_jin": 170840.0,
+      "production_jin": 160910.0,
+      "normal_sales_jin": 160910.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 563185.0,
+      "cost_yuan": 93847.5,
+      "profit_yuan": 469337.5
+    },
+    {
+      "year": 2028,
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "season": "单季",
+      "demand_jin": 132750.0,
+      "production_jin": 132750.0,
+      "normal_sales_jin": 132750.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 398250.0,
+      "cost_yuan": 66375.0,
+      "profit_yuan": 331875.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "season": "单季",
+      "demand_jin": 71400.0,
+      "production_jin": 71400.0,
+      "normal_sales_jin": 71400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 481950.0,
+      "cost_yuan": 67642.1053,
+      "profit_yuan": 414307.8947
+    },
+    {
+      "year": 2028,
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "season": "单季",
+      "demand_jin": 30000.0,
+      "production_jin": 30000.0,
+      "normal_sales_jin": 30000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 180000.0,
+      "cost_yuan": 20173.6842,
+      "profit_yuan": 159826.3158
+    },
+    {
+      "year": 2028,
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "season": "单季",
+      "demand_jin": 12500.0,
+      "production_jin": 12500.0,
+      "normal_sales_jin": 12500.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 93750.0,
+      "cost_yuan": 9473.6842,
+      "profit_yuan": 84276.3158
+    },
+    {
+      "year": 2028,
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "season": "单季",
+      "demand_jin": 1500.0,
+      "production_jin": 1800.0,
+      "normal_sales_jin": 1500.0,
+      "surplus_jin": 300.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 66000.0,
+      "cost_yuan": 6300.0,
+      "profit_yuan": 59700.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "season": "单季",
+      "demand_jin": 35100.0,
+      "production_jin": 35100.0,
+      "normal_sales_jin": 35100.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 52650.0,
+      "cost_yuan": 11700.0,
+      "profit_yuan": 40950.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "season": "单季",
+      "demand_jin": 36000.0,
+      "production_jin": 55550.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 19550.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 148768.75,
+      "cost_yuan": 50500.0,
+      "profit_yuan": 98268.75
+    },
+    {
+      "year": 2028,
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "season": "第一季",
+      "demand_jin": 18240.0,
+      "production_jin": 259800.0,
+      "normal_sales_jin": 18240.0,
+      "surplus_jin": 241560.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 1112160.0,
+      "cost_yuan": 173200.0,
+      "profit_yuan": 938960.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "season": "第二季",
+      "demand_jin": 18240.0,
+      "production_jin": 4800.0,
+      "normal_sales_jin": 4800.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 46080.0,
+      "cost_yuan": 3960.0,
+      "profit_yuan": 42120.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "season": "第一季",
+      "demand_jin": 13440.0,
+      "production_jin": 13440.0,
+      "normal_sales_jin": 13440.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 90720.0,
+      "cost_yuan": 6720.0,
+      "profit_yuan": 84000.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "season": "第一季",
+      "demand_jin": 3240.0,
+      "production_jin": 3240.0,
+      "normal_sales_jin": 3240.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 21060.0,
+      "cost_yuan": 2160.0,
+      "profit_yuan": 18900.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "season": "第一季",
+      "demand_jin": 43200.0,
+      "production_jin": 14400.0,
+      "normal_sales_jin": 14400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 79200.0,
+      "cost_yuan": 4320.0,
+      "profit_yuan": 74880.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第一季",
+      "demand_jin": 9000.0,
+      "production_jin": 324240.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 315240.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 1166340.0,
+      "cost_yuan": 77908.0,
+      "profit_yuan": 1088432.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第二季",
+      "demand_jin": 4050.0,
+      "production_jin": 12150.0,
+      "normal_sales_jin": 4050.0,
+      "surplus_jin": 8100.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 68040.0,
+      "cost_yuan": 3465.0,
+      "profit_yuan": 64575.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "season": "第二季",
+      "demand_jin": 150000.0,
+      "production_jin": 150000.0,
+      "normal_sales_jin": 150000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 375000.0,
+      "cost_yuan": 60000.0,
+      "profit_yuan": 315000.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "season": "第二季",
+      "demand_jin": 100000.0,
+      "production_jin": 268000.0,
+      "normal_sales_jin": 100000.0,
+      "surplus_jin": 168000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 460000.0,
+      "cost_yuan": 33500.0,
+      "profit_yuan": 426500.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "season": "第二季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 6000.0,
+      "profit_yuan": 111000.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "season": "第二季",
+      "demand_jin": 9000.0,
+      "production_jin": 39000.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 30000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 1380000.0,
+      "cost_yuan": 23400.0,
+      "profit_yuan": 1356600.0
+    },
+    {
+      "year": 2028,
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "season": "第二季",
+      "demand_jin": 18000.0,
+      "production_jin": 18000.0,
+      "normal_sales_jin": 18000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 288000.0,
+      "cost_yuan": 18000.0,
+      "profit_yuan": 270000.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "season": "单季",
+      "demand_jin": 21850.0,
+      "production_jin": 93225.0,
+      "normal_sales_jin": 21850.0,
+      "surplus_jin": 71375.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 431531.25,
+      "cost_yuan": 77381.0526,
+      "profit_yuan": 354150.1974
+    },
+    {
+      "year": 2029,
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "season": "单季",
+      "demand_jin": 22400.0,
+      "production_jin": 22400.0,
+      "normal_sales_jin": 22400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 184800.0,
+      "cost_yuan": 20631.5789,
+      "profit_yuan": 164168.4211
+    },
+    {
+      "year": 2029,
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "season": "单季",
+      "demand_jin": 33040.0,
+      "production_jin": 33040.0,
+      "normal_sales_jin": 33040.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 231280.0,
+      "cost_yuan": 33343.3333,
+      "profit_yuan": 197936.6667
+    },
+    {
+      "year": 2029,
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "season": "单季",
+      "demand_jin": 9875.0,
+      "production_jin": 9875.0,
+      "normal_sales_jin": 9875.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 66656.25,
+      "cost_yuan": 9216.6667,
+      "profit_yuan": 57439.5833
+    },
+    {
+      "year": 2029,
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "season": "单季",
+      "demand_jin": 170840.0,
+      "production_jin": 170840.0,
+      "normal_sales_jin": 170840.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 597940.0,
+      "cost_yuan": 99688.3493,
+      "profit_yuan": 498251.6507
+    },
+    {
+      "year": 2029,
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "season": "单季",
+      "demand_jin": 132750.0,
+      "production_jin": 135000.0,
+      "normal_sales_jin": 132750.0,
+      "surplus_jin": 2250.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 401625.0,
+      "cost_yuan": 67500.0,
+      "profit_yuan": 334125.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "season": "单季",
+      "demand_jin": 71400.0,
+      "production_jin": 71400.0,
+      "normal_sales_jin": 71400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 481950.0,
+      "cost_yuan": 67642.1053,
+      "profit_yuan": 414307.8947
+    },
+    {
+      "year": 2029,
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "season": "单季",
+      "demand_jin": 30000.0,
+      "production_jin": 30000.0,
+      "normal_sales_jin": 30000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 180000.0,
+      "cost_yuan": 20262.9061,
+      "profit_yuan": 159737.0939
+    },
+    {
+      "year": 2029,
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "season": "单季",
+      "demand_jin": 12500.0,
+      "production_jin": 15605.9809,
+      "normal_sales_jin": 12500.0,
+      "surplus_jin": 3105.9809,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 105397.4282,
+      "cost_yuan": 11827.6908,
+      "profit_yuan": 93569.7375
+    },
+    {
+      "year": 2029,
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "season": "单季",
+      "demand_jin": 1500.0,
+      "production_jin": 2700.0,
+      "normal_sales_jin": 1500.0,
+      "surplus_jin": 1200.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 84000.0,
+      "cost_yuan": 9450.0,
+      "profit_yuan": 74550.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "season": "单季",
+      "demand_jin": 35100.0,
+      "production_jin": 35100.0,
+      "normal_sales_jin": 35100.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 52650.0,
+      "cost_yuan": 11700.0,
+      "profit_yuan": 40950.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "season": "单季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 32727.2727,
+      "profit_yuan": 84272.7273
+    },
+    {
+      "year": 2029,
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "season": "单季",
+      "demand_jin": 14000.0,
+      "production_jin": 14000.0,
+      "normal_sales_jin": 14000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 77000.0,
+      "cost_yuan": 14000.0,
+      "profit_yuan": 63000.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "season": "第一季",
+      "demand_jin": 18240.0,
+      "production_jin": 38880.0,
+      "normal_sales_jin": 18240.0,
+      "surplus_jin": 20640.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 228480.0,
+      "cost_yuan": 25920.0,
+      "profit_yuan": 202560.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "season": "第二季",
+      "demand_jin": 18240.0,
+      "production_jin": 960.0,
+      "normal_sales_jin": 960.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 9216.0,
+      "cost_yuan": 792.0,
+      "profit_yuan": 8424.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 18,
+      "crop_name": "刀豆",
+      "season": "第一季",
+      "demand_jin": 13440.0,
+      "production_jin": 13440.0,
+      "normal_sales_jin": 13440.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 90720.0,
+      "cost_yuan": 6720.0,
+      "profit_yuan": 84000.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 19,
+      "crop_name": "芸豆",
+      "season": "第一季",
+      "demand_jin": 3240.0,
+      "production_jin": 3240.0,
+      "normal_sales_jin": 3240.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 21060.0,
+      "cost_yuan": 2160.0,
+      "profit_yuan": 18900.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "season": "第一季",
+      "demand_jin": 43200.0,
+      "production_jin": 19200.0,
+      "normal_sales_jin": 19200.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 105600.0,
+      "cost_yuan": 5760.0,
+      "profit_yuan": 99840.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第一季",
+      "demand_jin": 9000.0,
+      "production_jin": 1201080.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 1192080.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 4235280.0,
+      "cost_yuan": 289436.0,
+      "profit_yuan": 3945844.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第二季",
+      "demand_jin": 4050.0,
+      "production_jin": 28350.0,
+      "normal_sales_jin": 4050.0,
+      "surplus_jin": 24300.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 136080.0,
+      "cost_yuan": 8085.0,
+      "profit_yuan": 127995.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "season": "第二季",
+      "demand_jin": 150000.0,
+      "production_jin": 150000.0,
+      "normal_sales_jin": 150000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 375000.0,
+      "cost_yuan": 60000.0,
+      "profit_yuan": 315000.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "season": "第二季",
+      "demand_jin": 100000.0,
+      "production_jin": 268000.0,
+      "normal_sales_jin": 100000.0,
+      "surplus_jin": 168000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 460000.0,
+      "cost_yuan": 33500.0,
+      "profit_yuan": 426500.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "season": "第二季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 6000.0,
+      "profit_yuan": 111000.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "season": "第二季",
+      "demand_jin": 9000.0,
+      "production_jin": 39000.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 30000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 1380000.0,
+      "cost_yuan": 23400.0,
+      "profit_yuan": 1356600.0
+    },
+    {
+      "year": 2029,
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "season": "第二季",
+      "demand_jin": 18000.0,
+      "production_jin": 18000.0,
+      "normal_sales_jin": 18000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 288000.0,
+      "cost_yuan": 18000.0,
+      "profit_yuan": 270000.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 2,
+      "crop_name": "黑豆",
+      "season": "单季",
+      "demand_jin": 21850.0,
+      "production_jin": 57658.3333,
+      "normal_sales_jin": 21850.0,
+      "surplus_jin": 35808.3333,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 298156.25,
+      "cost_yuan": 48554.386,
+      "profit_yuan": 249601.864
+    },
+    {
+      "year": 2030,
+      "crop_id": 3,
+      "crop_name": "红豆",
+      "season": "单季",
+      "demand_jin": 22400.0,
+      "production_jin": 22400.0,
+      "normal_sales_jin": 22400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 184800.0,
+      "cost_yuan": 20631.5789,
+      "profit_yuan": 164168.4211
+    },
+    {
+      "year": 2030,
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "season": "单季",
+      "demand_jin": 33040.0,
+      "production_jin": 33040.0,
+      "normal_sales_jin": 33040.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 231280.0,
+      "cost_yuan": 33133.3333,
+      "profit_yuan": 198146.6667
+    },
+    {
+      "year": 2030,
+      "crop_id": 5,
+      "crop_name": "爬豆",
+      "season": "单季",
+      "demand_jin": 9875.0,
+      "production_jin": 10695.0,
+      "normal_sales_jin": 9875.0,
+      "surplus_jin": 820.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 69423.75,
+      "cost_yuan": 9870.0,
+      "profit_yuan": 59553.75
+    },
+    {
+      "year": 2030,
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "season": "单季",
+      "demand_jin": 170840.0,
+      "production_jin": 170840.0,
+      "normal_sales_jin": 170840.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 597940.0,
+      "cost_yuan": 98450.8493,
+      "profit_yuan": 499489.1507
+    },
+    {
+      "year": 2030,
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "season": "单季",
+      "demand_jin": 132750.0,
+      "production_jin": 132750.0,
+      "normal_sales_jin": 132750.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 398250.0,
+      "cost_yuan": 66375.0,
+      "profit_yuan": 331875.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "season": "单季",
+      "demand_jin": 71400.0,
+      "production_jin": 71400.0,
+      "normal_sales_jin": 71400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 481950.0,
+      "cost_yuan": 67642.1053,
+      "profit_yuan": 414307.8947
+    },
+    {
+      "year": 2030,
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "season": "单季",
+      "demand_jin": 30000.0,
+      "production_jin": 30000.0,
+      "normal_sales_jin": 30000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 180000.0,
+      "cost_yuan": 20000.0,
+      "profit_yuan": 160000.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 10,
+      "crop_name": "黍子",
+      "season": "单季",
+      "demand_jin": 12500.0,
+      "production_jin": 12542.5,
+      "normal_sales_jin": 12500.0,
+      "surplus_jin": 42.5,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 93909.375,
+      "cost_yuan": 9468.0,
+      "profit_yuan": 84441.375
+    },
+    {
+      "year": 2030,
+      "crop_id": 11,
+      "crop_name": "荞麦",
+      "season": "单季",
+      "demand_jin": 1500.0,
+      "production_jin": 12975.7033,
+      "normal_sales_jin": 1500.0,
+      "surplus_jin": 11475.7033,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 289514.067,
+      "cost_yuan": 44277.3445,
+      "profit_yuan": 245236.7225
+    },
+    {
+      "year": 2030,
+      "crop_id": 12,
+      "crop_name": "南瓜",
+      "season": "单季",
+      "demand_jin": 35100.0,
+      "production_jin": 35100.0,
+      "normal_sales_jin": 35100.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 52650.0,
+      "cost_yuan": 11700.0,
+      "profit_yuan": 40950.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 13,
+      "crop_name": "红薯",
+      "season": "单季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 32727.2727,
+      "profit_yuan": 84272.7273
+    },
+    {
+      "year": 2030,
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "season": "单季",
+      "demand_jin": 14000.0,
+      "production_jin": 7402.1053,
+      "normal_sales_jin": 7402.1053,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 40711.5789,
+      "cost_yuan": 7402.1053,
+      "profit_yuan": 33309.4737
+    },
+    {
+      "year": 2030,
+      "crop_id": 17,
+      "crop_name": "豇豆",
+      "season": "第一季",
+      "demand_jin": 18240.0,
+      "production_jin": 18240.0,
+      "normal_sales_jin": 18240.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 145920.0,
+      "cost_yuan": 12160.0,
+      "profit_yuan": 133760.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 22,
+      "crop_name": "茄子",
+      "season": "第一季",
+      "demand_jin": 43200.0,
+      "production_jin": 14400.0,
+      "normal_sales_jin": 14400.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 79200.0,
+      "cost_yuan": 4320.0,
+      "profit_yuan": 74880.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第一季",
+      "demand_jin": 9000.0,
+      "production_jin": 1387680.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 1378680.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 4888380.0,
+      "cost_yuan": 334156.0,
+      "profit_yuan": 4554224.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 29,
+      "crop_name": "黄瓜",
+      "season": "第二季",
+      "demand_jin": 4050.0,
+      "production_jin": 32400.0,
+      "normal_sales_jin": 4050.0,
+      "surplus_jin": 28350.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 153090.0,
+      "cost_yuan": 9240.0,
+      "profit_yuan": 143850.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 35,
+      "crop_name": "大白菜",
+      "season": "第二季",
+      "demand_jin": 150000.0,
+      "production_jin": 150000.0,
+      "normal_sales_jin": 150000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 375000.0,
+      "cost_yuan": 60000.0,
+      "profit_yuan": 315000.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 36,
+      "crop_name": "白萝卜",
+      "season": "第二季",
+      "demand_jin": 100000.0,
+      "production_jin": 268000.0,
+      "normal_sales_jin": 100000.0,
+      "surplus_jin": 168000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 460000.0,
+      "cost_yuan": 33500.0,
+      "profit_yuan": 426500.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 37,
+      "crop_name": "红萝卜",
+      "season": "第二季",
+      "demand_jin": 36000.0,
+      "production_jin": 36000.0,
+      "normal_sales_jin": 36000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 117000.0,
+      "cost_yuan": 6000.0,
+      "profit_yuan": 111000.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 38,
+      "crop_name": "榆黄菇",
+      "season": "第二季",
+      "demand_jin": 9000.0,
+      "production_jin": 39000.0,
+      "normal_sales_jin": 9000.0,
+      "surplus_jin": 30000.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 1380000.0,
+      "cost_yuan": 23400.0,
+      "profit_yuan": 1356600.0
+    },
+    {
+      "year": 2030,
+      "crop_id": 40,
+      "crop_name": "白灵菇",
+      "season": "第二季",
+      "demand_jin": 18000.0,
+      "production_jin": 18000.0,
+      "normal_sales_jin": 18000.0,
+      "surplus_jin": 0.0,
+      "surplus_treatment": "按正常价格的50%销售",
+      "revenue_yuan": 288000.0,
+      "cost_yuan": 18000.0,
+      "profit_yuan": 270000.0
+    }
+  ],
+  "annual_summary": [
+    {
+      "year": 2024,
+      "production_jin": 2613082.9164,
+      "normal_sales_jin": 948102.9426,
+      "surplus_jin": 1664979.9738,
+      "revenue_yuan": 10922515.8009,
+      "cost_yuan": 974870.0909,
+      "profit_yuan": 9947645.71
+    },
+    {
+      "year": 2025,
+      "production_jin": 1886340.7091,
+      "normal_sales_jin": 954985.7091,
+      "surplus_jin": 931355.0,
+      "revenue_yuan": 8347331.5364,
+      "cost_yuan": 898951.6908,
+      "profit_yuan": 7448379.8456
+    },
+    {
+      "year": 2026,
+      "production_jin": 2440257.5609,
+      "normal_sales_jin": 974117.0,
+      "surplus_jin": 1466140.5609,
+      "revenue_yuan": 10310319.9543,
+      "cost_yuan": 950231.3652,
+      "profit_yuan": 9360088.589
+    },
+    {
+      "year": 2027,
+      "production_jin": 2604219.6841,
+      "normal_sales_jin": 944105.0,
+      "surplus_jin": 1660114.6841,
+      "revenue_yuan": 10927751.164,
+      "cost_yuan": 976690.0997,
+      "profit_yuan": 9951061.0644
+    },
+    {
+      "year": 2028,
+      "production_jin": 1828120.0,
+      "normal_sales_jin": 947495.0,
+      "surplus_jin": 880625.0,
+      "revenue_yuan": 8201796.25,
+      "cost_yuan": 901959.7105,
+      "profit_yuan": 7299836.5395
+    },
+    {
+      "year": 2029,
+      "production_jin": 2485335.9809,
+      "normal_sales_jin": 972385.0,
+      "surplus_jin": 1512950.9809,
+      "revenue_yuan": 10458265.9282,
+      "cost_yuan": 955143.9557,
+      "profit_yuan": 9503121.9726
+    },
+    {
+      "year": 2030,
+      "production_jin": 2596523.6419,
+      "normal_sales_jin": 943347.1053,
+      "surplus_jin": 1653176.5366,
+      "revenue_yuan": 10922175.0209,
+      "cost_yuan": 971007.9753,
+      "profit_yuan": 9951167.0457
+    }
+  ],
+  "validation": {
+    "max_active_area_error_mu": 0.0,
+    "max_crop_count_excess": 0,
+    "max_min_area_violation_mu": 0.0,
+    "max_demand_excess_jin": 0.0,
+    "max_sales_closure_error_jin": 0.0,
+    "strict_rotation_violation_count": 0,
+    "minimum_bean_window_slack_mu": 0.0,
+    "all_basic_checks_pass": true
+  }
+}
