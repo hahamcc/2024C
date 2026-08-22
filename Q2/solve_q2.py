@@ -475,21 +475,6 @@ class Q2Model:
             values = bucket[(year, crop_id, season)]
             values["production"] += production
             values["cost"] += cost
-        for (item_scenario, crop_id, season, year), u_index in self.u.items():
-            if item_scenario != scenario:
-                continue
-            u_value = max(0.0, float(solution[u_index]))
-            if u_value <= 1e-8 and (year, crop_id, season) not in bucket:
-                continue
-            land_type = next(
-                item_land_type
-                for item_crop, item_land_type, item_season in self.param_info
-                if item_crop == crop_id and item_season == season
-            )
-            price = self.price_value(crop_id, land_type, season, year, scenario)
-            values = bucket[(year, crop_id, season)]
-            values["normal"] = u_value
-            values["revenue"] = price * u_value
 
         sales = []
         annual = defaultdict(
@@ -503,6 +488,18 @@ class Q2Model:
             }
         )
         for (year, crop_id, season), values in sorted(bucket.items()):
+            # 第二轮只直接最大化悲观利润，其他情景的辅助销量变量可能不会自动取满。
+            # 最终方案评价必须按题意重新取 min(情景产量, 情景预计销量)。
+            demand = self.demand_value(crop_id, season, year, scenario)
+            normal_sales = min(values["production"], demand)
+            land_type = next(
+                item_land_type
+                for item_crop, item_land_type, item_season in self.param_info
+                if item_crop == crop_id and item_season == season
+            )
+            price = self.price_value(crop_id, land_type, season, year, scenario)
+            values["normal"] = normal_sales
+            values["revenue"] = price * normal_sales
             surplus = max(0.0, values["production"] - values["normal"])
             profit = values["revenue"] - values["cost"]
             row = {
@@ -510,7 +507,7 @@ class Q2Model:
                 "crop_id": crop_id,
                 "crop_name": self.crop_info[crop_id]["crop_name"],
                 "season": season,
-                "demand_jin": round(self.demand_value(crop_id, season, year, scenario), 4),
+                "demand_jin": round(demand, 4),
                 "production_jin": round(values["production"], 4),
                 "normal_sales_jin": round(values["normal"], 4),
                 "surplus_jin": round(surplus, 4),
@@ -637,21 +634,43 @@ class Q2Model:
                 ]
                 + [0]
             )
-            vector_profit = float(self.scenario_profit[scenario] @ solution)
+            sales_optimality_error = max(
+                [
+                    abs(
+                        row["normal_sales_jin"]
+                        - min(row["production_jin"], row["demand_jin"])
+                    )
+                    for row in output["sales"]
+                ]
+                + [0]
+            )
+            formula_profit = sum(
+                row["revenue_yuan"] - row["cost_yuan"]
+                for row in output["sales"]
+            )
             reported_profit = float(output["totals"]["profit_yuan"])
             scenario_checks[scenario] = {
                 "max_demand_excess_jin": round(max(0.0, demand_excess), 8),
                 "max_sales_closure_error_jin": round(sales_closure, 8),
-                "profit_reconciliation_error_yuan": round(abs(vector_profit - reported_profit), 6),
+                "max_sales_optimality_error_jin": round(sales_optimality_error, 8),
+                "profit_reconciliation_error_yuan": round(abs(formula_profit - reported_profit), 6),
                 "pass": bool(
                     demand_excess <= 1e-3
                     and sales_closure <= 1e-3
-                    and abs(vector_profit - reported_profit) <= 1e-2
+                    and sales_optimality_error <= 1e-3
+                    and abs(formula_profit - reported_profit) <= 1e-2
                 ),
             }
 
         profits = [scenario_outputs[name]["totals"]["profit_yuan"] for name in SCENARIOS]
         monotonic = profits[0] + 1e-3 >= profits[1] and profits[1] + 1e-3 >= profits[2]
+        annual_monotonic = all(
+            scenario_outputs["optimistic"]["annual_summary"][index]["profit_yuan"] + 1e-3
+            >= scenario_outputs["baseline"]["annual_summary"][index]["profit_yuan"]
+            and scenario_outputs["baseline"]["annual_summary"][index]["profit_yuan"] + 1e-3
+            >= scenario_outputs["pessimistic"]["annual_summary"][index]["profit_yuan"]
+            for index in range(len(YEARS))
+        )
         basic_pass = bool(
             area_error <= 1e-4
             and max_crop_excess <= 0
@@ -660,6 +679,7 @@ class Q2Model:
             and min_bean_slack >= -1e-4
             and all(item["pass"] for item in scenario_checks.values())
             and monotonic
+            and annual_monotonic
         )
         return {
             "max_active_area_error_mu": round(max(0.0, area_error), 8),
@@ -669,6 +689,7 @@ class Q2Model:
             "minimum_bean_window_slack_mu": round(float(min_bean_slack), 8),
             "scenario_checks": scenario_checks,
             "profit_order_optimistic_ge_baseline_ge_pessimistic": bool(monotonic),
+            "annual_profit_order_optimistic_ge_baseline_ge_pessimistic": bool(annual_monotonic),
             "all_basic_checks_pass": basic_pass,
         }
 
@@ -749,10 +770,12 @@ def main() -> None:
         for scenario in SCENARIOS
     }
     validation = model.validate(solution, plan, scenario_outputs)
-    mean_profit = float(model.mean_profit @ solution)
-    pessimistic_profit = float(model.scenario_profit["pessimistic"] @ solution)
-    optimistic_profit = float(model.scenario_profit["optimistic"] @ solution)
-    baseline_profit = float(model.scenario_profit["baseline"] @ solution)
+    optimistic_profit = float(scenario_outputs["optimistic"]["totals"]["profit_yuan"])
+    baseline_profit = float(scenario_outputs["baseline"]["totals"]["profit_yuan"])
+    pessimistic_profit = float(scenario_outputs["pessimistic"]["totals"]["profit_yuan"])
+    mean_profit = (optimistic_profit + baseline_profit + pessimistic_profit) * SCENARIO_WEIGHT
+    if mean_profit + 1e-3 < floor:
+        raise RuntimeError("按最终种植方案重算的综合利润低于第二轮保留底线")
 
     output = {
         "model": "three_joint_stress_scenarios_two_round_milp",

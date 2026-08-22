@@ -25,7 +25,7 @@
     "message": "已达到设定的相对最优间隙 0.2000%",
     "mip_gap": 0.001912357829742222,
     "mip_dual_bound": -39530576.18515685,
-    "runtime_seconds": 47.651000022888184,
+    "runtime_seconds": 40.599000215530396,
     "node_count": 10.0,
     "solution_count": 10,
     "mean_profit_yuan": 39455123.8701
@@ -37,16 +37,16 @@
     "message": "已达到设定的相对最优间隙 0.8000%",
     "mip_gap": 0.00792497655031138,
     "mip_dual_bound": -35907737.44806028,
-    "runtime_seconds": 94.27499985694885,
+    "runtime_seconds": 89.53699994087219,
     "node_count": 416.0,
     "solution_count": 10,
     "mean_profit_floor_yuan": 37482367.6766,
-    "mean_profit_yuan": 37939000.8834,
-    "mean_profit_retention_ratio": 0.9615734830372943,
-    "optimistic_profit_yuan": 41098648.0,
-    "baseline_profit_yuan": 37092947.7168,
-    "pessimistic_profit_yuan": 35625406.9335,
-    "downside_gap_yuan": 2313593.9499
+    "mean_profit_yuan": 38979985.0381,
+    "mean_profit_retention_ratio": 0.9879574872573863,
+    "optimistic_profit_yuan": 42262344.147,
+    "baseline_profit_yuan": 39052204.0338,
+    "pessimistic_profit_yuan": 35625406.9336,
+    "downside_gap_yuan": 3354578.1045
   },
   "plan": [
     {
@@ -7801,76 +7801,76 @@
       },
       "totals": {
         "production_jin": 10266431.0012,
-        "normal_sales_jin": 8767693.5729,
-        "surplus_jin": 1498737.4284,
-        "revenue_yuan": 48002790.4516,
+        "normal_sales_jin": 8946567.2749,
+        "surplus_jin": 1319863.7263,
+        "revenue_yuan": 49166486.5985,
         "cost_yuan": 6904142.4526,
-        "profit_yuan": 41098648.0003,
-        "surplus_rate": 0.1459842693361324
+        "profit_yuan": 42262344.147,
+        "surplus_rate": 0.12856110620582037
       },
       "annual_summary": [
         {
           "year": 2024,
           "production_jin": 1440039.4126,
-          "normal_sales_jin": 1229101.4459,
-          "surplus_jin": 210937.9667,
-          "revenue_yuan": 6618611.947,
+          "normal_sales_jin": 1236370.1626,
+          "surplus_jin": 203669.25,
+          "revenue_yuan": 6667726.0345,
           "cost_yuan": 841058.1869,
-          "profit_yuan": 5777553.7601
+          "profit_yuan": 5826667.8476
         },
         {
           "year": 2025,
           "production_jin": 1523459.5562,
-          "normal_sales_jin": 1230076.7755,
-          "surplus_jin": 293382.7807,
-          "revenue_yuan": 6578813.381,
+          "normal_sales_jin": 1243735.5374,
+          "surplus_jin": 279724.0188,
+          "revenue_yuan": 6700160.482,
           "cost_yuan": 898894.5546,
-          "profit_yuan": 5679918.8265
+          "profit_yuan": 5801265.9275
         },
         {
           "year": 2026,
           "production_jin": 1447067.0257,
-          "normal_sales_jin": 1274994.9528,
-          "surplus_jin": 172072.0729,
-          "revenue_yuan": 6902351.541,
+          "normal_sales_jin": 1276695.3695,
+          "surplus_jin": 170371.6562,
+          "revenue_yuan": 6921137.3886,
           "cost_yuan": 934349.2669,
-          "profit_yuan": 5968002.2744
+          "profit_yuan": 5986788.1221
         },
         {
           "year": 2027,
           "production_jin": 1480100.2146,
-          "normal_sales_jin": 1289830.8927,
-          "surplus_jin": 190269.3219,
-          "revenue_yuan": 6960617.6951,
+          "normal_sales_jin": 1306980.6838,
+          "surplus_jin": 173119.5308,
+          "revenue_yuan": 7112159.4085,
           "cost_yuan": 985018.6195,
-          "profit_yuan": 5975599.076
+          "profit_yuan": 6127140.7893
         },
         {
           "year": 2028,
           "production_jin": 1489625.2826,
-          "normal_sales_jin": 1263547.0953,
-          "surplus_jin": 226078.1873,
-          "revenue_yuan": 6990954.306,
+          "normal_sales_jin": 1273592.512,
+          "surplus_jin": 216032.7706,
+          "revenue_yuan": 7065138.6157,
           "cost_yuan": 1036532.3507,
-          "profit_yuan": 5954421.9552
+          "profit_yuan": 6028606.2649
         },
         {
           "year": 2029,
           "production_jin": 1422610.2313,
-          "normal_sales_jin": 1181559.4957,
-          "surplus_jin": 241050.7356,
-          "revenue_yuan": 6646087.7858,
+          "normal_sales_jin": 1290725.148,
+          "surplus_jin": 131885.0833,
+          "revenue_yuan": 7244534.484,
           "cost_yuan": 1073249.1672,
-          "profit_yuan": 5572838.6185
+          "profit_yuan": 6171285.3167
         },
         {
           "year": 2030,
           "production_jin": 1463529.2782,
-          "normal_sales_jin": 1298582.915,
-          "surplus_jin": 164946.3633,
-          "revenue_yuan": 7305353.7957,
+          "normal_sales_jin": 1318467.8616,
+          "surplus_jin": 145061.4166,
+          "revenue_yuan": 7455630.1852,
           "cost_yuan": 1135040.3068,
-          "profit_yuan": 6170313.4896
+          "profit_yuan": 6320589.8789
         }
       ],
       "sales": [
@@ -7933,11 +7933,11 @@
           "season": "单季",
           "demand_jin": 10368.75,
           "production_jin": 11465.9722,
-          "normal_sales_jin": 3736.7,
-          "surplus_jin": 7729.2722,
-          "revenue_yuan": 25222.725,
+          "normal_sales_jin": 10368.75,
+          "surplus_jin": 1097.2222,
+          "revenue_yuan": 69989.0625,
           "cost_yuan": 9697.9167,
-          "profit_yuan": 15524.8083
+          "profit_yuan": 60291.1458
         },
         {
           "year": 2024,
@@ -8193,11 +8193,11 @@
           "season": "第一季",
           "demand_jin": 1890.0,
           "production_jin": 2640.0,
-          "normal_sales_jin": 1320.0,
-          "surplus_jin": 1320.0,
-          "revenue_yuan": 7623.0,
+          "normal_sales_jin": 1890.0,
+          "surplus_jin": 750.0,
+          "revenue_yuan": 10914.75,
           "cost_yuan": 1890.0,
-          "profit_yuan": 5733.0
+          "profit_yuan": 9024.75
         },
         {
           "year": 2024,
@@ -8414,11 +8414,11 @@
           "season": "第二季",
           "demand_jin": 18900.0,
           "production_jin": 19800.0,
-          "normal_sales_jin": 18833.3333,
-          "surplus_jin": 966.6667,
-          "revenue_yuan": 298320.0,
+          "normal_sales_jin": 18900.0,
+          "surplus_jin": 900.0,
+          "revenue_yuan": 299376.0,
           "cost_yuan": 18900.0,
-          "profit_yuan": 279420.0
+          "profit_yuan": 280476.0
         },
         {
           "year": 2024,
@@ -8505,11 +8505,11 @@
           "season": "单季",
           "demand_jin": 206716.4,
           "production_jin": 176956.2041,
-          "normal_sales_jin": 176040.1089,
-          "surplus_jin": 916.0952,
-          "revenue_yuan": 616140.3812,
+          "normal_sales_jin": 176956.2041,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 619346.7143,
           "cost_yuan": 105561.9557,
-          "profit_yuan": 510578.4255
+          "profit_yuan": 513784.7586
         },
         {
           "year": 2025,
@@ -8622,11 +8622,11 @@
           "season": "第一季",
           "demand_jin": 19152.0,
           "production_jin": 21178.6667,
-          "normal_sales_jin": 6996.0,
-          "surplus_jin": 14182.6667,
-          "revenue_yuan": 61704.72,
+          "normal_sales_jin": 19152.0,
+          "surplus_jin": 2026.6667,
+          "revenue_yuan": 168920.64,
           "cost_yuan": 14151.2,
-          "profit_yuan": 47553.52
+          "profit_yuan": 154769.44
         },
         {
           "year": 2025,
@@ -8676,9 +8676,9 @@
           "production_jin": 14483.3333,
           "normal_sales_jin": 14483.3333,
           "surplus_jin": 0.0,
-          "revenue_yuan": 59879.5313,
+          "revenue_yuan": 59879.5312,
           "cost_yuan": 14516.25,
-          "profit_yuan": 45363.2813
+          "profit_yuan": 45363.2812
         },
         {
           "year": 2025,
@@ -8947,11 +8947,11 @@
           "season": "第二季",
           "demand_jin": 7560.0,
           "production_jin": 6600.0,
-          "normal_sales_jin": 6013.3333,
-          "surplus_jin": 586.6667,
-          "revenue_yuan": 111979.692,
+          "normal_sales_jin": 6600.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 122904.54,
           "cost_yuan": 3307.5,
-          "profit_yuan": 108672.192
+          "profit_yuan": 119597.04
         },
         {
           "year": 2025,
@@ -9272,11 +9272,11 @@
           "season": "第一季",
           "demand_jin": 472.5,
           "production_jin": 1089.0,
-          "normal_sales_jin": 0.0,
-          "surplus_jin": 1089.0,
-          "revenue_yuan": 0.0,
+          "normal_sales_jin": 472.5,
+          "surplus_jin": 616.5,
+          "revenue_yuan": 3145.1224,
           "cost_yuan": 937.6763,
-          "profit_yuan": -937.6763
+          "profit_yuan": 2207.4462
         },
         {
           "year": 2026,
@@ -9311,11 +9311,11 @@
           "season": "第一季",
           "demand_jin": 2126.25,
           "production_jin": 2970.0,
-          "normal_sales_jin": 1485.0,
-          "surplus_jin": 1485.0,
-          "revenue_yuan": 11173.9753,
+          "normal_sales_jin": 2126.25,
+          "surplus_jin": 843.75,
+          "revenue_yuan": 15999.101,
           "cost_yuan": 2431.0125,
-          "profit_yuan": 8742.9628
+          "profit_yuan": 13568.0885
         },
         {
           "year": 2026,
@@ -9506,11 +9506,11 @@
           "season": "第二季",
           "demand_jin": 7560.0,
           "production_jin": 6600.0,
-          "normal_sales_jin": 6013.3333,
-          "surplus_jin": 586.6667,
-          "revenue_yuan": 110859.8951,
+          "normal_sales_jin": 6600.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 121675.4946,
           "cost_yuan": 3472.875,
-          "profit_yuan": 107387.0201
+          "profit_yuan": 118202.6196
         },
         {
           "year": 2026,
@@ -9610,11 +9610,11 @@
           "season": "单季",
           "demand_jin": 250126.844,
           "production_jin": 221453.5209,
-          "normal_sales_jin": 221450.8965,
-          "surplus_jin": 2.6244,
-          "revenue_yuan": 775078.1377,
+          "normal_sales_jin": 221453.5209,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 775087.3232,
           "cost_yuan": 141423.1983,
-          "profit_yuan": 633654.9394
+          "profit_yuan": 633664.1249
         },
         {
           "year": 2027,
@@ -9779,11 +9779,11 @@
           "season": "第一季",
           "demand_jin": 15750.0,
           "production_jin": 17416.6667,
-          "normal_sales_jin": 2992.0,
-          "surplus_jin": 14424.6667,
-          "revenue_yuan": 13637.9801,
+          "normal_sales_jin": 15750.0,
+          "surplus_jin": 1666.6667,
+          "revenue_yuan": 71790.8379,
           "cost_yuan": 19245.5156,
-          "profit_yuan": -5607.5355
+          "profit_yuan": 52545.3223
         },
         {
           "year": 2027,
@@ -9844,11 +9844,11 @@
           "season": "第一季",
           "demand_jin": 1890.0,
           "production_jin": 2970.0,
-          "normal_sales_jin": 0.0,
-          "surplus_jin": 2970.0,
-          "revenue_yuan": 0.0,
+          "normal_sales_jin": 1890.0,
+          "surplus_jin": 1080.0,
+          "revenue_yuan": 12060.8608,
           "cost_yuan": 2187.9113,
-          "profit_yuan": -2187.9113
+          "profit_yuan": 9872.9495
         },
         {
           "year": 2027,
@@ -9883,11 +9883,11 @@
           "season": "第一季",
           "demand_jin": 2362.5,
           "production_jin": 3300.0,
-          "normal_sales_jin": 1650.0,
-          "surplus_jin": 1650.0,
-          "revenue_yuan": 10027.9266,
+          "normal_sales_jin": 2362.5,
+          "surplus_jin": 937.5,
+          "revenue_yuan": 14358.1676,
           "cost_yuan": 1458.6075,
-          "profit_yuan": 8569.3191
+          "profit_yuan": 12899.5601
         },
         {
           "year": 2027,
@@ -10052,11 +10052,11 @@
           "season": "第二季",
           "demand_jin": 9450.0,
           "production_jin": 11550.0,
-          "normal_sales_jin": 8250.0,
-          "surplus_jin": 3300.0,
-          "revenue_yuan": 455682.7322,
+          "normal_sales_jin": 9450.0,
+          "surplus_jin": 2100.0,
+          "revenue_yuan": 521963.8569,
           "cost_yuan": 7657.6894,
-          "profit_yuan": 448025.0429
+          "profit_yuan": 514306.1676
         },
         {
           "year": 2027,
@@ -10065,11 +10065,11 @@
           "season": "第二季",
           "demand_jin": 7560.0,
           "production_jin": 6600.0,
-          "normal_sales_jin": 6013.3333,
-          "surplus_jin": 586.6667,
-          "revenue_yuan": 109751.2961,
+          "normal_sales_jin": 6600.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 120458.7397,
           "cost_yuan": 3646.5188,
-          "profit_yuan": 106104.7774
+          "profit_yuan": 116812.2209
         },
         {
           "year": 2027,
@@ -10156,11 +10156,11 @@
           "season": "单季",
           "demand_jin": 10368.75,
           "production_jin": 11465.9722,
-          "normal_sales_jin": 1622.5,
-          "surplus_jin": 9843.4722,
-          "revenue_yuan": 10951.875,
+          "normal_sales_jin": 10368.75,
+          "surplus_jin": 1097.2222,
+          "revenue_yuan": 69989.0625,
           "cost_yuan": 11880.5269,
-          "profit_yuan": -928.6519
+          "profit_yuan": 58108.5356
         },
         {
           "year": 2028,
@@ -10442,11 +10442,11 @@
           "season": "第一季",
           "demand_jin": 2362.5,
           "production_jin": 3300.0,
-          "normal_sales_jin": 1650.0,
-          "surplus_jin": 1650.0,
-          "revenue_yuan": 10529.3229,
+          "normal_sales_jin": 2362.5,
+          "surplus_jin": 937.5,
+          "revenue_yuan": 15076.076,
           "cost_yuan": 1531.5379,
-          "profit_yuan": 8997.785
+          "profit_yuan": 13544.5381
         },
         {
           "year": 2028,
@@ -10624,11 +10624,11 @@
           "season": "第二季",
           "demand_jin": 7560.0,
           "production_jin": 6600.0,
-          "normal_sales_jin": 6013.3333,
-          "surplus_jin": 586.6667,
-          "revenue_yuan": 108653.7832,
+          "normal_sales_jin": 6600.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 119254.1523,
           "cost_yuan": 3828.8447,
-          "profit_yuan": 104824.9385
+          "profit_yuan": 115425.3076
         },
         {
           "year": 2028,
@@ -10663,11 +10663,11 @@
           "season": "单季",
           "demand_jin": 59850.0,
           "production_jin": 56868.7778,
-          "normal_sales_jin": 10249.9089,
-          "surplus_jin": 46618.8689,
-          "revenue_yuan": 33312.2039,
+          "normal_sales_jin": 56868.7778,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 184823.5278,
           "cost_yuan": 71422.6307,
-          "profit_yuan": -38110.4267
+          "profit_yuan": 113400.8971
         },
         {
           "year": 2029,
@@ -10676,11 +10676,11 @@
           "season": "单季",
           "demand_jin": 22942.5,
           "production_jin": 25370.2778,
-          "normal_sales_jin": 3740.0,
-          "surplus_jin": 21630.2778,
-          "revenue_yuan": 28050.0,
+          "normal_sales_jin": 22942.5,
+          "surplus_jin": 2427.7778,
+          "revenue_yuan": 172068.75,
           "cost_yuan": 25543.7119,
-          "profit_yuan": 2506.2881
+          "profit_yuan": 146525.0381
         },
         {
           "year": 2029,
@@ -10715,11 +10715,11 @@
           "season": "单季",
           "demand_jin": 10368.75,
           "production_jin": 11465.9722,
-          "normal_sales_jin": 2607.0,
-          "surplus_jin": 8858.9722,
-          "revenue_yuan": 17597.25,
+          "normal_sales_jin": 10368.75,
+          "surplus_jin": 1097.2222,
+          "revenue_yuan": 69989.0625,
           "cost_yuan": 12377.2722,
-          "profit_yuan": 5219.9778
+          "profit_yuan": 57611.7903
         },
         {
           "year": 2029,
@@ -10754,11 +10754,11 @@
           "season": "单季",
           "demand_jin": 74970.0,
           "production_jin": 82903.3333,
-          "normal_sales_jin": 44349.8,
-          "surplus_jin": 38553.5333,
-          "revenue_yuan": 299361.15,
+          "normal_sales_jin": 74970.0,
+          "surplus_jin": 7933.3333,
+          "revenue_yuan": 506047.5,
           "cost_yuan": 95682.8287,
-          "profit_yuan": 203678.3213
+          "profit_yuan": 410364.6713
         },
         {
           "year": 2029,
@@ -10780,11 +10780,11 @@
           "season": "单季",
           "demand_jin": 13125.0,
           "production_jin": 14513.8889,
-          "normal_sales_jin": 8987.0,
-          "surplus_jin": 5526.8889,
-          "revenue_yuan": 67402.5,
+          "normal_sales_jin": 13125.0,
+          "surplus_jin": 1388.8889,
+          "revenue_yuan": 98437.5,
           "cost_yuan": 13400.9564,
-          "profit_yuan": 54001.5436
+          "profit_yuan": 85036.5436
         },
         {
           "year": 2029,
@@ -11053,11 +11053,11 @@
           "season": "第一季",
           "demand_jin": 630.0,
           "production_jin": 660.0,
-          "normal_sales_jin": 392.3333,
-          "surplus_jin": 267.6667,
-          "revenue_yuan": 3811.7904,
+          "normal_sales_jin": 630.0,
+          "surplus_jin": 30.0,
+          "revenue_yuan": 6120.8868,
           "cost_yuan": 482.4344,
-          "profit_yuan": 3329.3559
+          "profit_yuan": 5638.4524
         },
         {
           "year": 2029,
@@ -11170,11 +11170,11 @@
           "season": "第二季",
           "demand_jin": 7560.0,
           "production_jin": 6600.0,
-          "normal_sales_jin": 6013.3333,
-          "surplus_jin": 586.6667,
-          "revenue_yuan": 107567.2453,
+          "normal_sales_jin": 6600.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 118061.6107,
           "cost_yuan": 4020.2869,
-          "profit_yuan": 103546.9584
+          "profit_yuan": 114041.3238
         },
         {
           "year": 2029,
@@ -11209,11 +11209,11 @@
           "season": "单季",
           "demand_jin": 59850.0,
           "production_jin": 35312.6499,
-          "normal_sales_jin": 35311.3306,
-          "surplus_jin": 1.3194,
-          "revenue_yuan": 114761.8243,
+          "normal_sales_jin": 35312.6499,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 114766.1123,
           "cost_yuan": 47548.7509,
-          "profit_yuan": 67213.0735
+          "profit_yuan": 67217.3614
         },
         {
           "year": 2030,
@@ -11261,11 +11261,11 @@
           "season": "单季",
           "demand_jin": 10368.75,
           "production_jin": 11465.9722,
-          "normal_sales_jin": 1955.25,
-          "surplus_jin": 9510.7222,
-          "revenue_yuan": 13197.9375,
+          "normal_sales_jin": 10368.75,
+          "surplus_jin": 1097.2222,
+          "revenue_yuan": 69989.0625,
           "cost_yuan": 12996.1358,
-          "profit_yuan": 201.8017
+          "profit_yuan": 56992.9267
         },
         {
           "year": 2030,
@@ -11326,11 +11326,11 @@
           "season": "单季",
           "demand_jin": 13125.0,
           "production_jin": 14513.8889,
-          "normal_sales_jin": 1828.75,
-          "surplus_jin": 12685.1389,
-          "revenue_yuan": 13715.625,
+          "normal_sales_jin": 13125.0,
+          "surplus_jin": 1388.8889,
+          "revenue_yuan": 98437.5,
           "cost_yuan": 13956.6539,
-          "profit_yuan": -241.0289
+          "profit_yuan": 84480.8461
         },
         {
           "year": 2030,
@@ -11534,11 +11534,11 @@
           "season": "第一季",
           "demand_jin": 2362.5,
           "production_jin": 3300.0,
-          "normal_sales_jin": 2308.6227,
-          "surplus_jin": 991.3773,
-          "revenue_yuan": 16242.3198,
+          "normal_sales_jin": 2362.5,
+          "surplus_jin": 937.5,
+          "revenue_yuan": 16621.3737,
           "cost_yuan": 1688.5205,
-          "profit_yuan": 14553.7993
+          "profit_yuan": 14932.8532
         },
         {
           "year": 2030,
@@ -11742,11 +11742,11 @@
           "season": "第二季",
           "demand_jin": 4410.0,
           "production_jin": 4620.0,
-          "normal_sales_jin": 4290.0,
-          "surplus_jin": 330.0,
-          "revenue_yuan": 299586.7,
+          "normal_sales_jin": 4410.0,
+          "surplus_jin": 210.0,
+          "revenue_yuan": 307966.7476,
           "cost_yuan": 59098.2178,
-          "profit_yuan": 240488.4823
+          "profit_yuan": 248868.5298
         }
       ]
     },
@@ -11760,76 +11760,76 @@
       },
       "totals": {
         "production_jin": 9333119.0918,
-        "normal_sales_jin": 8113427.3744,
-        "surplus_jin": 1219691.7173,
-        "revenue_yuan": 43997090.1697,
+        "normal_sales_jin": 8420365.3165,
+        "surplus_jin": 912753.7753,
+        "revenue_yuan": 45956346.4863,
         "cost_yuan": 6904142.4526,
-        "profit_yuan": 37092947.7173,
-        "surplus_rate": 0.130684255210202
+        "profit_yuan": 39052204.0338,
+        "surplus_rate": 0.0977972922366262
       },
       "annual_summary": [
         {
           "year": 2024,
           "production_jin": 1309126.7387,
-          "normal_sales_jin": 1154757.6555,
-          "surplus_jin": 154369.0832,
-          "revenue_yuan": 6130901.922,
+          "normal_sales_jin": 1181713.4888,
+          "surplus_jin": 127413.2499,
+          "revenue_yuan": 6334709.0053,
           "cost_yuan": 841058.1869,
-          "profit_yuan": 5289843.7351
+          "profit_yuan": 5493650.8184
         },
         {
           "year": 2025,
           "production_jin": 1384963.233,
-          "normal_sales_jin": 1146933.5787,
-          "surplus_jin": 238029.6542,
-          "revenue_yuan": 6092322.8746,
+          "normal_sales_jin": 1175615.162,
+          "surplus_jin": 209348.071,
+          "revenue_yuan": 6305542.62,
           "cost_yuan": 898894.5546,
-          "profit_yuan": 5193428.3199
+          "profit_yuan": 5406648.0653
         },
         {
           "year": 2026,
           "production_jin": 1315515.4778,
-          "normal_sales_jin": 1190989.8673,
-          "surplus_jin": 124525.6105,
-          "revenue_yuan": 6358775.6238,
+          "normal_sales_jin": 1200593.2006,
+          "surplus_jin": 114922.2772,
+          "revenue_yuan": 6478286.0062,
           "cost_yuan": 934349.2669,
-          "profit_yuan": 5424426.3571
+          "profit_yuan": 5543936.7395
         },
         {
           "year": 2027,
           "production_jin": 1345545.6494,
-          "normal_sales_jin": 1198045.4536,
-          "surplus_jin": 147500.1958,
-          "revenue_yuan": 6466921.8874,
+          "normal_sales_jin": 1224431.1727,
+          "surplus_jin": 121114.4767,
+          "revenue_yuan": 6628451.8172,
           "cost_yuan": 985018.6195,
-          "profit_yuan": 5481903.268
+          "profit_yuan": 5643433.1979
         },
         {
           "year": 2028,
           "production_jin": 1354204.8025,
-          "normal_sales_jin": 1049148.3745,
-          "surplus_jin": 305056.428,
-          "revenue_yuan": 5811238.8114,
+          "normal_sales_jin": 1195394.1019,
+          "surplus_jin": 158810.7006,
+          "revenue_yuan": 6577636.3858,
           "cost_yuan": 1036532.3507,
-          "profit_yuan": 4774706.4609
+          "profit_yuan": 5541104.0353
         },
         {
           "year": 2029,
           "production_jin": 1293282.0284,
-          "normal_sales_jin": 1150187.5285,
-          "surplus_jin": 143094.4999,
-          "revenue_yuan": 6311359.7538,
+          "normal_sales_jin": 1208357.8618,
+          "surplus_jin": 84924.1666,
+          "revenue_yuan": 6724467.2028,
           "cost_yuan": 1073249.1672,
-          "profit_yuan": 5238110.5863
+          "profit_yuan": 5651218.0352
         },
         {
           "year": 2030,
           "production_jin": 1330481.162,
-          "normal_sales_jin": 1223364.9163,
-          "surplus_jin": 107116.2457,
-          "revenue_yuan": 6825569.2967,
+          "normal_sales_jin": 1234260.3287,
+          "surplus_jin": 96220.8333,
+          "revenue_yuan": 6907253.449,
           "cost_yuan": 1135040.3068,
-          "profit_yuan": 5690528.99
+          "profit_yuan": 5772213.1422
         }
       ],
       "sales": [
@@ -11853,11 +11853,11 @@
           "season": "单季",
           "demand_jin": 21850.0,
           "production_jin": 23063.8889,
-          "normal_sales_jin": 5415.0,
-          "surplus_jin": 17648.8889,
-          "revenue_yuan": 40612.5,
+          "normal_sales_jin": 21850.0,
+          "surplus_jin": 1213.8889,
+          "revenue_yuan": 163875.0,
           "cost_yuan": 20393.3333,
-          "profit_yuan": 20219.1667
+          "profit_yuan": 143481.6667
         },
         {
           "year": 2024,
@@ -11957,11 +11957,11 @@
           "season": "单季",
           "demand_jin": 12500.0,
           "production_jin": 13194.4444,
-          "normal_sales_jin": 2912.5,
-          "surplus_jin": 10281.9444,
-          "revenue_yuan": 21843.75,
+          "normal_sales_jin": 12500.0,
+          "surplus_jin": 694.4444,
+          "revenue_yuan": 93750.0,
           "cost_yuan": 10392.6894,
-          "profit_yuan": 11451.0606
+          "profit_yuan": 83357.3106
         },
         {
           "year": 2024,
@@ -12152,11 +12152,11 @@
           "season": "第一季",
           "demand_jin": 1800.0,
           "production_jin": 2400.0,
-          "normal_sales_jin": 1200.0,
-          "surplus_jin": 1200.0,
-          "revenue_yuan": 6930.0,
+          "normal_sales_jin": 1800.0,
+          "surplus_jin": 600.0,
+          "revenue_yuan": 10395.0,
           "cost_yuan": 1890.0,
-          "profit_yuan": 5040.0
+          "profit_yuan": 8505.0
         },
         {
           "year": 2024,
@@ -12373,11 +12373,11 @@
           "season": "第二季",
           "demand_jin": 18000.0,
           "production_jin": 18000.0,
-          "normal_sales_jin": 17666.6667,
-          "surplus_jin": 333.3333,
-          "revenue_yuan": 274186.6667,
+          "normal_sales_jin": 18000.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 279360.0,
           "cost_yuan": 18900.0,
-          "profit_yuan": 255286.6667
+          "profit_yuan": 260460.0
         },
         {
           "year": 2024,
@@ -12412,11 +12412,11 @@
           "season": "单季",
           "demand_jin": 21850.0,
           "production_jin": 23063.8889,
-          "normal_sales_jin": 8750.0,
-          "surplus_jin": 14313.8889,
-          "revenue_yuan": 65625.0,
+          "normal_sales_jin": 21850.0,
+          "surplus_jin": 1213.8889,
+          "revenue_yuan": 163875.0,
           "cost_yuan": 21227.3158,
-          "profit_yuan": 44397.6842
+          "profit_yuan": 142647.6842
         },
         {
           "year": 2025,
@@ -12451,11 +12451,11 @@
           "season": "单季",
           "demand_jin": 9875.0,
           "production_jin": 10423.6111,
-          "normal_sales_jin": 4414.5639,
-          "surplus_jin": 6009.0472,
-          "revenue_yuan": 29798.3062,
+          "normal_sales_jin": 9875.0,
+          "surplus_jin": 548.6111,
+          "revenue_yuan": 66656.25,
           "cost_yuan": 10182.8125,
-          "profit_yuan": 19615.4937
+          "profit_yuan": 56473.4375
         },
         {
           "year": 2025,
@@ -12464,11 +12464,11 @@
           "season": "单季",
           "demand_jin": 197426.975,
           "production_jin": 160869.2765,
-          "normal_sales_jin": 160036.4626,
-          "surplus_jin": 832.8138,
-          "revenue_yuan": 560127.6193,
+          "normal_sales_jin": 160869.2765,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 563042.4676,
           "cost_yuan": 105561.9557,
-          "profit_yuan": 454565.6635
+          "profit_yuan": 457480.5118
         },
         {
           "year": 2025,
@@ -12516,11 +12516,11 @@
           "season": "单季",
           "demand_jin": 12500.0,
           "production_jin": 13194.4444,
-          "normal_sales_jin": 3745.0,
-          "surplus_jin": 9449.4444,
-          "revenue_yuan": 28087.5,
+          "normal_sales_jin": 12500.0,
+          "surplus_jin": 694.4444,
+          "revenue_yuan": 93750.0,
           "cost_yuan": 10845.1184,
-          "profit_yuan": 17242.3816
+          "profit_yuan": 82904.8816
         },
         {
           "year": 2025,
@@ -12906,11 +12906,11 @@
           "season": "第二季",
           "demand_jin": 7200.0,
           "production_jin": 6000.0,
-          "normal_sales_jin": 5466.6667,
-          "surplus_jin": 533.3333,
-          "revenue_yuan": 97728.1467,
+          "normal_sales_jin": 6000.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 107262.6,
           "cost_yuan": 3307.5,
-          "profit_yuan": 94420.6467
+          "profit_yuan": 103955.1
         },
         {
           "year": 2025,
@@ -13062,11 +13062,11 @@
           "season": "单季",
           "demand_jin": 12500.0,
           "production_jin": 13194.4444,
-          "normal_sales_jin": 9880.0,
-          "surplus_jin": 3314.4444,
-          "revenue_yuan": 74100.0,
+          "normal_sales_jin": 12500.0,
+          "surplus_jin": 694.4444,
+          "revenue_yuan": 93750.0,
           "cost_yuan": 11576.25,
-          "profit_yuan": 62523.75
+          "profit_yuan": 82173.75
         },
         {
           "year": 2026,
@@ -13231,11 +13231,11 @@
           "season": "第一季",
           "demand_jin": 450.0,
           "production_jin": 990.0,
-          "normal_sales_jin": 0.0,
-          "surplus_jin": 990.0,
-          "revenue_yuan": 0.0,
+          "normal_sales_jin": 450.0,
+          "surplus_jin": 540.0,
+          "revenue_yuan": 2995.3547,
           "cost_yuan": 937.6763,
-          "profit_yuan": -937.6763
+          "profit_yuan": 2057.6784
         },
         {
           "year": 2026,
@@ -13465,11 +13465,11 @@
           "season": "第二季",
           "demand_jin": 7200.0,
           "production_jin": 6000.0,
-          "normal_sales_jin": 5466.6667,
-          "surplus_jin": 533.3333,
-          "revenue_yuan": 94796.3023,
+          "normal_sales_jin": 6000.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 104044.722,
           "cost_yuan": 3472.875,
-          "profit_yuan": 91323.4273
+          "profit_yuan": 100571.847
         },
         {
           "year": 2026,
@@ -13478,11 +13478,11 @@
           "season": "第二季",
           "demand_jin": 18000.0,
           "production_jin": 18000.0,
-          "normal_sales_jin": 12000.0,
-          "surplus_jin": 6000.0,
-          "revenue_yuan": 175233.216,
+          "normal_sales_jin": 18000.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 262849.824,
           "cost_yuan": 20837.25,
-          "profit_yuan": 154395.966
+          "profit_yuan": 242012.574
         },
         {
           "year": 2026,
@@ -13569,11 +13569,11 @@
           "season": "单季",
           "demand_jin": 228151.548,
           "production_jin": 201321.3826,
-          "normal_sales_jin": 201318.9968,
-          "surplus_jin": 2.3858,
-          "revenue_yuan": 704616.4888,
+          "normal_sales_jin": 201321.3826,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 704624.8393,
           "cost_yuan": 141423.1983,
-          "profit_yuan": 563193.2905
+          "profit_yuan": 563201.641
         },
         {
           "year": 2027,
@@ -13621,11 +13621,11 @@
           "season": "单季",
           "demand_jin": 12500.0,
           "production_jin": 13194.4444,
-          "normal_sales_jin": 2200.0,
-          "surplus_jin": 10994.4444,
-          "revenue_yuan": 16500.0,
+          "normal_sales_jin": 12500.0,
+          "surplus_jin": 694.4444,
+          "revenue_yuan": 93750.0,
           "cost_yuan": 11933.8404,
-          "profit_yuan": 4566.1596
+          "profit_yuan": 81816.1596
         },
         {
           "year": 2027,
@@ -13738,11 +13738,11 @@
           "season": "第一季",
           "demand_jin": 15000.0,
           "production_jin": 15833.3333,
-          "normal_sales_jin": 2000.0,
-          "surplus_jin": 13833.3333,
-          "revenue_yuan": 9116.2969,
+          "normal_sales_jin": 15000.0,
+          "surplus_jin": 833.3333,
+          "revenue_yuan": 68372.2266,
           "cost_yuan": 19245.5156,
-          "profit_yuan": -10129.2188
+          "profit_yuan": 49126.7109
         },
         {
           "year": 2027,
@@ -13803,11 +13803,11 @@
           "season": "第一季",
           "demand_jin": 1800.0,
           "production_jin": 2700.0,
-          "normal_sales_jin": 0.0,
-          "surplus_jin": 2700.0,
-          "revenue_yuan": 0.0,
+          "normal_sales_jin": 1800.0,
+          "surplus_jin": 900.0,
+          "revenue_yuan": 11486.5341,
           "cost_yuan": 2187.9113,
-          "profit_yuan": -2187.9113
+          "profit_yuan": 9298.6228
         },
         {
           "year": 2027,
@@ -13842,11 +13842,11 @@
           "season": "第一季",
           "demand_jin": 2250.0,
           "production_jin": 3000.0,
-          "normal_sales_jin": 1500.0,
-          "surplus_jin": 1500.0,
-          "revenue_yuan": 9116.2969,
+          "normal_sales_jin": 2250.0,
+          "surplus_jin": 750.0,
+          "revenue_yuan": 13674.4453,
           "cost_yuan": 1458.6075,
-          "profit_yuan": 7657.6894
+          "profit_yuan": 12215.8378
         },
         {
           "year": 2027,
@@ -14024,11 +14024,11 @@
           "season": "第二季",
           "demand_jin": 7200.0,
           "production_jin": 6000.0,
-          "normal_sales_jin": 5466.6667,
-          "surplus_jin": 533.3333,
-          "revenue_yuan": 91952.4132,
+          "normal_sales_jin": 6000.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 100923.3803,
           "cost_yuan": 3646.5188,
-          "profit_yuan": 88305.8944
+          "profit_yuan": 97276.8616
         },
         {
           "year": 2027,
@@ -14076,11 +14076,11 @@
           "season": "单季",
           "demand_jin": 21850.0,
           "production_jin": 23063.8889,
-          "normal_sales_jin": 9538.6364,
-          "surplus_jin": 13525.2525,
-          "revenue_yuan": 71539.7727,
+          "normal_sales_jin": 21850.0,
+          "surplus_jin": 1213.8889,
+          "revenue_yuan": 163875.0,
           "cost_yuan": 23548.8129,
-          "profit_yuan": 47990.9598
+          "profit_yuan": 140326.1871
         },
         {
           "year": 2028,
@@ -14115,11 +14115,11 @@
           "season": "单季",
           "demand_jin": 9875.0,
           "production_jin": 10423.6111,
-          "normal_sales_jin": 1475.0,
-          "surplus_jin": 8948.6111,
-          "revenue_yuan": 9956.25,
+          "normal_sales_jin": 9875.0,
+          "surplus_jin": 548.6111,
+          "revenue_yuan": 66656.25,
           "cost_yuan": 11880.5269,
-          "profit_yuan": -1924.2769
+          "profit_yuan": 54775.7231
         },
         {
           "year": 2028,
@@ -14141,11 +14141,11 @@
           "season": "单季",
           "demand_jin": 190579.793,
           "production_jin": 188251.5305,
-          "normal_sales_jin": 112770.0,
-          "surplus_jin": 75481.5305,
-          "revenue_yuan": 338310.0,
+          "normal_sales_jin": 188251.5305,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 564754.5914,
           "cost_yuan": 124748.2212,
-          "profit_yuan": 213561.7788
+          "profit_yuan": 440006.3702
         },
         {
           "year": 2028,
@@ -14154,11 +14154,11 @@
           "season": "单季",
           "demand_jin": 71400.0,
           "production_jin": 73657.645,
-          "normal_sales_jin": 48944.0,
-          "surplus_jin": 24713.645,
-          "revenue_yuan": 330372.0,
+          "normal_sales_jin": 71400.0,
+          "surplus_jin": 2257.645,
+          "revenue_yuan": 481950.0,
           "cost_yuan": 89127.3935,
-          "profit_yuan": 241244.6065
+          "profit_yuan": 392822.6065
         },
         {
           "year": 2028,
@@ -14167,11 +14167,11 @@
           "season": "单季",
           "demand_jin": 30000.0,
           "production_jin": 31666.6667,
-          "normal_sales_jin": 17619.0,
-          "surplus_jin": 14047.6667,
-          "revenue_yuan": 105714.0,
+          "normal_sales_jin": 30000.0,
+          "surplus_jin": 1666.6667,
+          "revenue_yuan": 180000.0,
           "cost_yuan": 28072.4054,
-          "profit_yuan": 77641.5946
+          "profit_yuan": 151927.5946
         },
         {
           "year": 2028,
@@ -14180,11 +14180,11 @@
           "season": "单季",
           "demand_jin": 12500.0,
           "production_jin": 13194.4444,
-          "normal_sales_jin": 1567.5,
-          "surplus_jin": 11626.9444,
-          "revenue_yuan": 11756.25,
+          "normal_sales_jin": 12500.0,
+          "surplus_jin": 694.4444,
+          "revenue_yuan": 93750.0,
           "cost_yuan": 12762.8156,
-          "profit_yuan": -1006.5656
+          "profit_yuan": 80987.1844
         },
         {
           "year": 2028,
@@ -14193,11 +14193,11 @@
           "season": "单季",
           "demand_jin": 1500.0,
           "production_jin": 1583.3333,
-          "normal_sales_jin": 0.0,
-          "surplus_jin": 1583.3333,
-          "revenue_yuan": 0.0,
+          "normal_sales_jin": 1500.0,
+          "surplus_jin": 83.3333,
+          "revenue_yuan": 60000.0,
           "cost_yuan": 6735.9305,
-          "profit_yuan": -6735.9305
+          "profit_yuan": 53264.0695
         },
         {
           "year": 2028,
@@ -14401,11 +14401,11 @@
           "season": "第一季",
           "demand_jin": 2250.0,
           "production_jin": 3000.0,
-          "normal_sales_jin": 0.0,
-          "surplus_jin": 3000.0,
-          "revenue_yuan": 0.0,
+          "normal_sales_jin": 2250.0,
+          "surplus_jin": 750.0,
+          "revenue_yuan": 14358.1676,
           "cost_yuan": 1531.5379,
-          "profit_yuan": -1531.5379
+          "profit_yuan": 12826.6297
         },
         {
           "year": 2028,
@@ -14583,11 +14583,11 @@
           "season": "第二季",
           "demand_jin": 7200.0,
           "production_jin": 6000.0,
-          "normal_sales_jin": 5466.6667,
-          "surplus_jin": 533.3333,
-          "revenue_yuan": 89193.8408,
+          "normal_sales_jin": 6000.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 97895.6789,
           "cost_yuan": 3828.8447,
-          "profit_yuan": 85364.9961
+          "profit_yuan": 94066.8342
         },
         {
           "year": 2028,
@@ -14635,11 +14635,11 @@
           "season": "单季",
           "demand_jin": 21850.0,
           "production_jin": 23063.8889,
-          "normal_sales_jin": 3400.0,
-          "surplus_jin": 19663.8889,
-          "revenue_yuan": 25500.0,
+          "normal_sales_jin": 21850.0,
+          "surplus_jin": 1213.8889,
+          "revenue_yuan": 163875.0,
           "cost_yuan": 25543.7119,
-          "profit_yuan": -43.7119
+          "profit_yuan": 138331.2881
         },
         {
           "year": 2029,
@@ -14674,11 +14674,11 @@
           "season": "单季",
           "demand_jin": 9875.0,
           "production_jin": 10423.6111,
-          "normal_sales_jin": 2370.0,
-          "surplus_jin": 8053.6111,
-          "revenue_yuan": 15997.5,
+          "normal_sales_jin": 9875.0,
+          "surplus_jin": 548.6111,
+          "revenue_yuan": 66656.25,
           "cost_yuan": 12377.2722,
-          "profit_yuan": 3620.2278
+          "profit_yuan": 54278.9778
         },
         {
           "year": 2029,
@@ -14713,11 +14713,11 @@
           "season": "单季",
           "demand_jin": 71400.0,
           "production_jin": 75366.6667,
-          "normal_sales_jin": 40318.0,
-          "surplus_jin": 35048.6667,
-          "revenue_yuan": 272146.5,
+          "normal_sales_jin": 71400.0,
+          "surplus_jin": 3966.6667,
+          "revenue_yuan": 481950.0,
           "cost_yuan": 95682.8287,
-          "profit_yuan": 176463.6713
+          "profit_yuan": 386267.1713
         },
         {
           "year": 2029,
@@ -15012,11 +15012,11 @@
           "season": "第一季",
           "demand_jin": 600.0,
           "production_jin": 600.0,
-          "normal_sales_jin": 0.0,
-          "surplus_jin": 600.0,
-          "revenue_yuan": 0.0,
+          "normal_sales_jin": 600.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 5829.416,
           "cost_yuan": 482.4344,
-          "profit_yuan": -482.4344
+          "profit_yuan": 5346.9816
         },
         {
           "year": 2029,
@@ -15129,11 +15129,11 @@
           "season": "第二季",
           "demand_jin": 7200.0,
           "production_jin": 6000.0,
-          "normal_sales_jin": 5466.6667,
-          "surplus_jin": 533.3333,
-          "revenue_yuan": 86518.0256,
+          "normal_sales_jin": 6000.0,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 94958.8086,
           "cost_yuan": 4020.2869,
-          "profit_yuan": 82497.7387
+          "profit_yuan": 90938.5216
         },
         {
           "year": 2029,
@@ -15168,11 +15168,11 @@
           "season": "单季",
           "demand_jin": 57000.0,
           "production_jin": 32102.409,
-          "normal_sales_jin": 32101.2096,
-          "surplus_jin": 1.1994,
-          "revenue_yuan": 104328.9312,
+          "normal_sales_jin": 32102.409,
+          "surplus_jin": 0.0,
+          "revenue_yuan": 104332.8293,
           "cost_yuan": 47548.7509,
-          "profit_yuan": 56780.1804
+          "profit_yuan": 56784.0785
         },
         {
           "year": 2030,
@@ -15285,11 +15285,11 @@
           "season": "单季",
           "demand_jin": 12500.0,
           "production_jin": 13194.4444,
-          "normal_sales_jin": 1662.5,
-          "surplus_jin": 11531.9444,
-          "revenue_yuan": 12468.75,
+          "normal_sales_jin": 12500.0,
+          "surplus_jin": 694.4444,
+          "revenue_yuan": 93750.0,
           "cost_yuan": 13956.6539,
-          "profit_yuan": -1487.9039
+          "profit_yuan": 79793.3461
         },
         {
           "year": 2030,
@@ -15493,11 +15493,11 @@
           "season": "第一季",
           "demand_jin": 2250.0,
           "production_jin": 3000.0,
-          "normal_sales_jin": 2193.287,
-          "surplus_jin": 806.713,
-          "revenue_yuan": 15430.8756,
+          "normal_sales_jin": 2250.0,
+          "surplus_jin": 750.0,
+          "revenue_yuan": 15829.8798,
           "cost_yuan": 1688.5205,
-          "profit_yuan": 13742.3551
+          "profit_yuan": 14141.3592
         },
         {
           "year": 2030,
@@ -15719,9 +15719,9 @@
       },
       "totals": {
         "production_jin": 8399807.1829,
-        "normal_sales_jin": 7865060.0141,
+        "normal_sales_jin": 7865060.014,
         "surplus_jin": 534747.1689,
-        "revenue_yuan": 42529549.3863,
+        "revenue_yuan": 42529549.3862,
         "cost_yuan": 6904142.4526,
         "profit_yuan": 35625406.9336,
         "surplus_rate": 0.0636618385703683
@@ -15748,9 +15748,9 @@
         {
           "year": 2026,
           "production_jin": 1183963.9301,
-          "normal_sales_jin": 1118605.6802,
+          "normal_sales_jin": 1118605.6801,
           "surplus_jin": 65358.25,
-          "revenue_yuan": 5997400.3498,
+          "revenue_yuan": 5997400.3497,
           "cost_yuan": 934349.2669,
           "profit_yuan": 5063051.083
         },
@@ -16982,9 +16982,9 @@
           "season": "单季",
           "demand_jin": 153674.7188,
           "production_jin": 153674.7187,
-          "normal_sales_jin": 153674.7188,
+          "normal_sales_jin": 153674.7187,
           "surplus_jin": 0.0,
-          "revenue_yuan": 461024.1563,
+          "revenue_yuan": 461024.1562,
           "cost_yuan": 101596.6353,
           "profit_yuan": 359427.521
         },
@@ -19678,24 +19678,28 @@
     "scenario_checks": {
       "optimistic": {
         "max_demand_excess_jin": 0.0,
-        "max_sales_closure_error_jin": 0.0001,
-        "profit_reconciliation_error_yuan": 0.000323,
+        "max_sales_closure_error_jin": 0.0,
+        "max_sales_optimality_error_jin": 0.0,
+        "profit_reconciliation_error_yuan": 0.0011,
         "pass": true
       },
       "baseline": {
         "max_demand_excess_jin": 0.0,
-        "max_sales_closure_error_jin": 0.0001,
-        "profit_reconciliation_error_yuan": 0.000473,
+        "max_sales_closure_error_jin": 0.0,
+        "max_sales_optimality_error_jin": 0.0,
+        "profit_reconciliation_error_yuan": 0.0001,
         "pass": true
       },
       "pessimistic": {
         "max_demand_excess_jin": 0.0,
-        "max_sales_closure_error_jin": 0.0001,
-        "profit_reconciliation_error_yuan": 8.3e-05,
+        "max_sales_closure_error_jin": 0.0,
+        "max_sales_optimality_error_jin": 0.0,
+        "profit_reconciliation_error_yuan": 0.0,
         "pass": true
       }
     },
     "profit_order_optimistic_ge_baseline_ge_pessimistic": true,
+    "annual_profit_order_optimistic_ge_baseline_ge_pessimistic": true,
     "all_basic_checks_pass": true
   }
 }
