@@ -88,7 +88,8 @@ def validate_and_summarise(payload, frames, land, crop, param):
             {"group": "profit_closure", "case": case, "metric": "sales_profit_minus_objective_yuan", "value": abs(profit - result_profit), "expected": 0, "pass": abs(profit - result_profit) <= 1e-3},
         ])
         summaries[case] = {"profit": result_profit, "production": production, "normal": normal, "surplus": surplus, "normal_ratio": normal / production, "normal_revenue": normal_revenue, "discount_revenue": discount_revenue, "cost": cost}
-    expected_ratio = {1: 0.927233, 2: 0.406259}
+    # 与当前 K=2 基准 JSON 对应；结果更新后须同步重算并锁定，避免图中混入旧口径。
+    expected_ratio = {1: 0.914516, 2: 0.387557}
     for case, ratio in expected_ratio.items():
         gap = abs(summaries[case]["normal_ratio"] - ratio)
         audits.append({"group": "figure_1", "case": case, "metric": "normal_sales_ratio", "value": summaries[case]["normal_ratio"], "expected": ratio, "pass": gap <= 1e-5})

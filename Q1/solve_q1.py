@@ -21,9 +21,9 @@ from scipy.optimize import Bounds, LinearConstraint, milp
 from scipy.sparse import coo_matrix
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(".")
 INPUT = ROOT / "C题_预处理数据表_第一问修订版.xlsx"
-OUTPUT_DIR = Path(__file__).resolve().parent / "output"
+OUTPUT_DIR = ROOT / "Q1" / "output"
 YEARS = list(range(2024, 2031))
 EPS = 1e-6
 
@@ -114,10 +114,6 @@ class ModelBuilder:
                 "time_limit": time_limit,
                 "mip_rel_gap": mip_gap,
                 "presolve": True,
-                # This crop-planning formulation has many interchangeable
-                # binary patterns. Disabling symmetry detection avoids a long
-                # preprocessing stall in the bundled HiGHS runtime.
-                "mip_detect_symmetry": False,
                 "disp": True,
             },
         )
@@ -284,6 +280,12 @@ class Q1Model:
         self.rice_mode: dict[tuple[str, int], int] = {}
         self.combinations: list[tuple[str, int, str, int]] = []
         self._build()
+        self.profit_objective = np.asarray(self.model.objective, dtype=float).copy()
+        self.optimization_stage = "profit"
+        self.dispersion_delta: float | None = None
+        self.baseline_profit: float | None = None
+        self.profit_floor: float | None = None
+        self.management_cap: int | None = None
 
     def _build(self) -> None:
         self._create_variables_and_objective()
@@ -490,6 +492,67 @@ class Q1Model:
                 start[self.model.names[self.rice_mode[(row["land_id"], int(row["year"]))]]] = 1.0
         return start
 
+    def configure_dispersion_minimization(self, delta: float) -> None:
+        """二阶段优化：保留至少 (1-delta) 的基准利润，再最小化种植地块次数。"""
+        if not 0 <= delta < 1:
+            raise ValueError("dispersion delta 必须满足 0 <= delta < 1")
+        path = OUTPUT_DIR / f"q1_case{self.case_number}.json"
+        if not path.exists():
+            raise FileNotFoundError(
+                f"缺少小问{self.case_number}的利润基准 JSON；请先使用 --profit-only 求解利润模型"
+            )
+        previous = json.loads(path.read_text(encoding="utf-8"))
+        if previous.get("optimization_stage") == "dispersion":
+            baseline_value = previous.get("baseline_profit_yuan")
+            if baseline_value is None:
+                raise ValueError(
+                    f"小问{self.case_number}的第二阶段结果缺少原始利润基准，"
+                    "请先使用 --profit-only 求解利润模型"
+                )
+            baseline = float(baseline_value)
+        else:
+            baseline = float(previous["objective_profit_yuan"])
+        floor = (1.0 - delta) * baseline
+
+        profit_coefficients = {
+            index: float(coefficient)
+            for index, coefficient in enumerate(self.profit_objective)
+            if abs(coefficient) > 1e-12
+        }
+        # 原目标为“最小化负利润”，故利润不低于 floor 等价于 c^T v <= -floor。
+        self.model.add_constraint(
+            profit_coefficients,
+            upper=-floor,
+            name="profit_retention_for_dispersion",
+        )
+        self.model.objective = [0.0] * len(self.model.names)
+        for index in self.y.values():
+            self.model.objective[index] = 1.0
+
+        self.optimization_stage = "dispersion"
+        self.dispersion_delta = float(delta)
+        self.baseline_profit = baseline
+        self.profit_floor = floor
+
+    def configure_management_cap_feasibility(self, cap: int) -> None:
+        """检验给定利润下限下，管理单元数不超过 cap 是否可行。
+
+        这是一个常数目标的 MIP：找到任意满足“利润保留 + 单元数上限”的
+        方案即可。若 Gurobi 证明模型不可行，则该 cap 可被严格排除。
+        """
+        if self.optimization_stage != "dispersion":
+            raise RuntimeError("管理单元数上限检验必须在配置第二阶段利润下限后执行")
+        if cap < 1:
+            raise ValueError("management_cap 必须为正整数")
+        self.model.add_constraint(
+            {index: 1.0 for index in self.y.values()},
+            upper=float(cap),
+            name="management_unit_cap",
+        )
+        self.model.objective = [0.0] * len(self.model.names)
+        self.optimization_stage = "management_cap_feasibility"
+        self.management_cap = int(cap)
+
     def solve(
         self,
         time_limit: float,
@@ -569,6 +632,29 @@ class Q1Model:
 
         annual_rows = [{"year": year, **{name: round(value, 4) for name, value in annual[year].items()}} for year in YEARS]
         validation = self.validate(solution, plan, sales)
+        profit_value = -float(self.profit_objective @ solution)
+        dispersion_counts = defaultdict(int)
+        for row in plan:
+            dispersion_counts[(row["year"], row["season"], row["crop_id"], row["crop_name"])] += 1
+        maximum_dispersion = max(dispersion_counts.values(), default=0)
+        maximum_items = [
+            {
+                "year": year,
+                "season": season,
+                "crop_id": crop_id,
+                "crop_name": crop_name,
+                "plot_count": count,
+            }
+            for (year, season, crop_id, crop_name), count in dispersion_counts.items()
+            if count == maximum_dispersion
+        ]
+        if self.optimization_stage in {"dispersion", "management_cap_feasibility"}:
+            floor_slack = profit_value - float(self.profit_floor)
+            validation["profit_floor_slack_yuan"] = round(floor_slack, 4)
+            validation["profit_floor_check_pass"] = floor_slack >= -1e-3
+            validation["all_basic_checks_pass"] = bool(
+                validation["all_basic_checks_pass"] and validation["profit_floor_check_pass"]
+            )
         return {
             "case_number": self.case_number,
             "case_name": "超过预期销售量的部分滞销" if self.case_number == 1 else "超过部分按正常价格的50%销售",
@@ -576,17 +662,56 @@ class Q1Model:
             "success": bool(result.success),
             "status": int(result.status),
             "message": result.message,
-            "objective_profit_yuan": round(-float(result.fun), 4),
-            "mip_gap": None if getattr(result, "mip_gap", None) is None else float(result.mip_gap),
+            "optimization_stage": self.optimization_stage,
+            "objective_profit_yuan": round(profit_value, 4),
+            "baseline_profit_yuan": self.baseline_profit,
+            "profit_floor_yuan": self.profit_floor,
+            "dispersion_delta": self.dispersion_delta,
+            "management_cap": self.management_cap,
+            "profit_retention_ratio": (
+                None if self.baseline_profit is None else profit_value / self.baseline_profit
+            ),
+            "plot_assignment_count": int(round(sum(solution[index] for index in self.y.values()))),
+            "average_plots_per_crop_season_year": (
+                0.0 if not dispersion_counts else sum(dispersion_counts.values()) / len(dispersion_counts)
+            ),
+            "maximum_plots_for_one_crop_season_year": maximum_dispersion,
+            "maximum_dispersion_items": maximum_items,
+            "mip_gap": (
+                None
+                if self.optimization_stage in {"dispersion", "management_cap_feasibility"}
+                or result.mip_gap is None
+                else float(result.mip_gap)
+            ),
+            "dispersion_mip_gap": (
+                float(result.mip_gap)
+                if self.optimization_stage == "dispersion" and result.mip_gap is not None
+                else None
+            ),
+            "management_cap_mip_gap": (
+                float(result.mip_gap)
+                if self.optimization_stage == "management_cap_feasibility" and result.mip_gap is not None
+                else None
+            ),
             "best_bound_profit_yuan": (
                 None
-                if result.mip_dual_bound is None
+                if self.optimization_stage in {"dispersion", "management_cap_feasibility"}
+                or result.mip_dual_bound is None
                 else round(-float(result.mip_dual_bound), 4)
             ),
             "absolute_bound_gap_yuan": (
                 None
-                if result.mip_dual_bound is None
+                if self.optimization_stage in {"dispersion", "management_cap_feasibility"}
+                or result.mip_dual_bound is None
                 else round(-float(result.mip_dual_bound) + float(result.fun), 4)
+            ),
+            "dispersion_best_bound": (
+                float(result.mip_dual_bound)
+                if self.optimization_stage == "dispersion" and result.mip_dual_bound is not None
+                else None
+            ),
+            "management_cap_feasibility": (
+                "feasible" if self.optimization_stage == "management_cap_feasibility" else None
             ),
             "runtime_seconds": result.runtime_seconds,
             "node_count": result.node_count,
@@ -697,10 +822,21 @@ def solve_case(
     use_warm_start: bool,
     mip_focus: int,
     threads: int,
+    dispersion_delta: float | None,
+    management_cap: int | None,
     max_crops_override: int | None,
 ) -> Path:
     print(f"\n========== 求解第一问小问{case_number} ==========")
     model = Q1Model(case_number, max_crops_override=max_crops_override)
+    if dispersion_delta is not None:
+        model.configure_dispersion_minimization(dispersion_delta)
+        print(
+            f"二阶段分散度优化：基准利润 {model.baseline_profit:,.2f} 元；"
+            f"利润下限 {model.profit_floor:,.2f} 元；delta={dispersion_delta:.2%}"
+        )
+    if management_cap is not None:
+        model.configure_management_cap_feasibility(management_cap)
+        print(f"管理单元数可行性检验：要求不超过 {management_cap} 个单元")
     print(f"变量数：{len(model.model.names):,}；约束数：{len(model.model.constraint_lower):,}")
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     result = model.solve(
@@ -711,11 +847,52 @@ def solve_case(
         mip_focus=mip_focus,
         threads=threads,
     )
-    output = model.extract(result)
+    if result.x is None:
+        if model.optimization_stage != "management_cap_feasibility":
+            raise RuntimeError(f"小问{case_number}未得到可行解：{result.message}")
+        feasibility = "infeasible_proven" if result.status == 3 else "undetermined"
+        output = {
+            "case_number": case_number,
+            "case_name": "超过预期销售量的部分滞销" if case_number == 1 else "超过部分按正常价格的50%销售",
+            "solver": result.solver_name,
+            "success": bool(result.success),
+            "status": int(result.status),
+            "message": result.message,
+            "optimization_stage": model.optimization_stage,
+            "management_cap": model.management_cap,
+            "management_cap_feasibility": feasibility,
+            "baseline_profit_yuan": model.baseline_profit,
+            "profit_floor_yuan": model.profit_floor,
+            "dispersion_delta": model.dispersion_delta,
+            "runtime_seconds": result.runtime_seconds,
+            "node_count": result.node_count,
+            "solution_count": result.solution_count,
+        }
+    else:
+        output = model.extract(result)
     output_path = OUTPUT_DIR / f"q1_case{case_number}.json"
     output_path.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
+    if result.x is None:
+        print(f"管理单元数上限检验结论：{output['management_cap_feasibility']}")
+        print(f"求解状态：{output['message']}")
+        print(f"明细输出：{output_path}")
+        return output_path
+
     print(f"小问{case_number}总利润：{output['objective_profit_yuan']:,.2f} 元")
-    if output["best_bound_profit_yuan"] is not None:
+    if output["optimization_stage"] == "dispersion":
+        print(
+            f"地块启用次数：{output['plot_assignment_count']:,}；"
+            f"分散度目标 MIP gap：{output['dispersion_mip_gap']:.6%}；"
+            f"利润保留率：{output['profit_retention_ratio']:.6%}"
+        )
+    elif output["optimization_stage"] == "management_cap_feasibility":
+        print(
+            f"管理单元数：{output['plot_assignment_count']:,}；"
+            f"上限：{output['management_cap']:,}；"
+            f"可行性：{output['management_cap_feasibility']}；"
+            f"利润保留率：{output['profit_retention_ratio']:.6%}"
+        )
+    elif output["best_bound_profit_yuan"] is not None:
         print(f"利润上界：{output['best_bound_profit_yuan']:,.2f} 元；MIP gap：{output['mip_gap']:.6%}")
     print(f"求解状态：{output['message']}")
     print(f"基础校验：{output['validation']['all_basic_checks_pass']}")
@@ -733,6 +910,13 @@ def main() -> None:
     parser.add_argument("--no-warm-start", action="store_true", help="不读取已有JSON作为Gurobi热启动")
     parser.add_argument("--mip-focus", type=int, choices=[0, 1, 2, 3], default=3, help="Gurobi求解重点；3侧重压低界")
     parser.add_argument("--threads", type=int, default=0, help="Gurobi线程数；0表示自动")
+    parser.add_argument("--dispersion-delta", type=float, default=0.01, help="利润最大允许损失比例；默认 1%%")
+    parser.add_argument("--profit-only", action="store_true", help="仅求最大利润，不进行二阶段分散度优化")
+    parser.add_argument(
+        "--management-cap",
+        type=int,
+        help="在利润保留下检验管理单元数不超过该值是否可行；需配合二阶段求解使用",
+    )
     parser.add_argument("--max-crops", type=int, choices=[1, 2, 3], help="覆盖每地块每季最大作物种数；水浇地题面单作季仍保持1")
     parser.add_argument("--output-dir", type=Path, default=OUTPUT_DIR, help="JSON 与求解日志输出目录")
     args = parser.parse_args()
@@ -742,6 +926,8 @@ def main() -> None:
     if not INPUT.exists():
         raise FileNotFoundError(f"缺少预处理工作簿：{INPUT}；请先运行 q1_workbook.mjs prepare")
     cases = [1, 2] if args.case == "both" else [int(args.case)]
+    if args.management_cap is not None and args.profit_only:
+        parser.error("--management-cap 不能与 --profit-only 同时使用")
     for case_number in cases:
         solve_case(
             case_number,
@@ -751,6 +937,8 @@ def main() -> None:
             not args.no_warm_start,
             args.mip_focus,
             args.threads,
+            None if args.profit_only else args.dispersion_delta,
+            args.management_cap,
             args.max_crops,
         )
 
