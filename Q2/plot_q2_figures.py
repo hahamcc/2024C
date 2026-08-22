@@ -8,7 +8,6 @@
 from __future__ import annotations
 
 import json
-import re
 from pathlib import Path
 
 import matplotlib.font_manager as fm
@@ -18,8 +17,8 @@ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Rectangle
 
 
 HERE = Path(__file__).resolve().parent
-RESULT_PATH = HERE / "output" / "q2_result.json"
-STAGE2_LOG_PATH = HERE / "output" / "q2_stage2.log"
+RESULT_PATH = HERE / "output" / "q2_retention_95.json"
+STAGE1_RESULT_PATH = HERE / "output" / "q2_stage1.json"
 FIGURE_DIR = HERE / "output" / "figures"
 
 # 色盲友好且适合论文打印的协调配色。
@@ -56,10 +55,17 @@ def configure_chinese_font() -> None:
 
 def load_result() -> dict:
     if not RESULT_PATH.exists():
-        raise FileNotFoundError("缺少 q2_result.json，请先运行 solve_q2.py")
+        raise FileNotFoundError("缺少 q2_retention_95.json，无法绘制95%主方案")
+    if not STAGE1_RESULT_PATH.exists():
+        raise FileNotFoundError("缺少 q2_stage1.json，无法绘制两轮收益—风险比较")
     result = json.loads(RESULT_PATH.read_text(encoding="utf-8"))
+    stage1_result = json.loads(STAGE1_RESULT_PATH.read_text(encoding="utf-8"))
     if not result.get("validation", {}).get("all_basic_checks_pass"):
-        raise ValueError("结果尚未通过基础约束核验，停止绘图")
+        raise ValueError("95%主方案尚未通过基础约束核验，停止绘图")
+    if not stage1_result.get("validation", {}).get("all_basic_checks_pass"):
+        raise ValueError("第一轮方案尚未通过基础约束核验，停止绘图")
+    # 95%敏感性文件保存第二轮完整方案，第一轮完整指标单独保存在 q2_stage1.json。
+    result["stage1"] = stage1_result["stage1"]
     return result
 
 
@@ -267,20 +273,17 @@ def plot_optimization_flow() -> None:
     save_figure(fig, "q2_two_round_optimization_flow")
 
 
-def stage1_pessimistic_profit_wan() -> float:
-    """第二轮热启动即第一轮方案；从求解日志读取其悲观目标值。"""
-    if not STAGE2_LOG_PATH.exists():
-        raise FileNotFoundError("缺少 q2_stage2.log，无法读取第一轮悲观利润")
-    text = STAGE2_LOG_PATH.read_text(encoding="utf-8", errors="ignore")
-    match = re.search(r"Loaded user MIP start with objective\s+(-?[0-9.eE+\-]+)", text)
-    if not match:
-        raise ValueError("q2_stage2.log 中未找到第一轮悲观利润热启动值")
-    return abs(float(match.group(1))) / 10_000
+def stage1_pessimistic_profit_wan(result: dict) -> float:
+    """从第一轮结构化结果读取悲观情景利润。"""
+    stored = result.get("stage1", {}).get("pessimistic_profit_yuan")
+    if stored is None:
+        raise ValueError("q2_stage1.json 中缺少第一轮悲观情景利润")
+    return float(stored) / 10_000
 
 
 def plot_risk_return_tradeoff(result: dict) -> None:
     stage1_mean = result["stage1"]["mean_profit_yuan"] / 10_000
-    stage1_pess = stage1_pessimistic_profit_wan()
+    stage1_pess = stage1_pessimistic_profit_wan(result)
     stage2_mean = result["stage2"]["mean_profit_yuan"] / 10_000
     stage2_pess = result["stage2"]["pessimistic_profit_yuan"] / 10_000
     floor = result["stage2"]["mean_profit_floor_yuan"] / 10_000
@@ -290,23 +293,19 @@ def plot_risk_return_tradeoff(result: dict) -> None:
     mean_pct = mean_delta / stage1_mean * 100
     pess_pct = pess_delta / stage1_pess * 100
 
-    # 用断轴保留 95% 基准线与可行区域，同时压缩 3750—3850 的无信息区间。
-    fig = plt.figure(figsize=(10.2, 5.1), constrained_layout=True)
-    grid_spec = fig.add_gridspec(1, 2, width_ratios=(0.78, 4.7), wspace=0.045)
-    ax_floor = fig.add_subplot(grid_spec[0, 0])
-    ax = fig.add_subplot(grid_spec[0, 1], sharey=ax_floor)
+    # 采用单一连续坐标轴，完整展示 95% 下限到第一轮结果之间的收益—风险区间。
+    fig, ax = plt.subplots(figsize=(9.4, 5.1), constrained_layout=True)
 
-    xmin = min(stage1_mean, stage2_mean) - 18
+    xmin = floor - 10
     xmax = max(stage1_mean, stage2_mean) + 18
     ymin = min(stage1_pess, stage2_pess) - 14
     ymax = max(stage1_pess, stage2_pess) + 19
 
-    # 绿色区域表示满足综合利润保留约束；左侧窄轴专门保留 95% 下限。
-    ax_floor.axvspan(floor, floor + 8, color=COLORS["soft_green"], alpha=0.52, zorder=0)
-    ax.axvspan(xmin, xmax, color=COLORS["soft_green"], alpha=0.52, zorder=0)
-    ax_floor.axvline(floor, color=COLORS["pessimistic"], linestyle=":", linewidth=2.8, zorder=2)
-    ax_floor.text(
-        floor + 0.7, ymax - 2.0,
+    # 绿色区域表示满足综合利润保留约束。
+    ax.axvspan(floor, xmax, color=COLORS["soft_green"], alpha=0.52, zorder=0)
+    ax.axvline(floor, color=COLORS["pessimistic"], linestyle=":", linewidth=2.8, zorder=2)
+    ax.text(
+        floor + 3.0, ymax - 2.0,
         f"95%下限\n{floor:.1f}",
         fontsize=10.6, color=COLORS["pessimistic"], ha="left", va="top", fontweight="bold",
     )
@@ -353,44 +352,23 @@ def plot_risk_return_tradeoff(result: dict) -> None:
         zorder=5,
     )
 
-    ax_floor.set_xlim(floor - 7, floor + 8)
     ax.set_xlim(xmin, xmax)
-    ax_floor.set_ylim(ymin, ymax)
     ax.set_ylim(ymin, ymax)
-    ax_floor.set_xticks([floor])
-    ax_floor.set_xticklabels([f"{floor:.0f}"])
-    ax_floor.set_ylabel("悲观情景利润（万元）", fontsize=14.0, labelpad=6)
-    fig.supxlabel("三情景综合利润（万元）", fontsize=14.0)
-
-    for current_ax in (ax_floor, ax):
-        current_ax.grid(axis="both", color=COLORS["grid"], linewidth=1.0, linestyle="--", alpha=0.7)
-        current_ax.tick_params(axis="both", labelsize=11.2)
-        current_ax.spines["top"].set_visible(False)
-        current_ax.spines["right"].set_visible(False)
-        current_ax.spines["left"].set_color(COLORS["dark"])
-        current_ax.spines["bottom"].set_color(COLORS["dark"])
-        current_ax.spines["left"].set_linewidth(1.4)
-        current_ax.spines["bottom"].set_linewidth(1.4)
-
-    ax_floor.spines["right"].set_visible(False)
-    ax.spines["left"].set_visible(False)
-    ax.tick_params(axis="y", left=False, labelleft=False)
-
-    # 断轴符号明确说明中间区间被压缩，而非数据连续。
-    break_size = 0.014
-    break_kw = dict(color=COLORS["dark"], clip_on=False, linewidth=1.5)
-    ax_floor.plot((1 - break_size, 1 + break_size), (-break_size, +break_size),
-                  transform=ax_floor.transAxes, **break_kw)
-    ax_floor.plot((1 - break_size, 1 + break_size), (1 - break_size, 1 + break_size),
-                  transform=ax_floor.transAxes, **break_kw)
-    ax.plot((-break_size, +break_size), (-break_size, +break_size),
-            transform=ax.transAxes, **break_kw)
-    ax.plot((-break_size, +break_size), (1 - break_size, 1 + break_size),
-            transform=ax.transAxes, **break_kw)
+    ax.set_xlabel("三情景综合利润（万元）", fontsize=14.0, labelpad=7)
+    ax.set_ylabel("悲观情景利润（万元）", fontsize=14.0, labelpad=7)
+    ax.grid(axis="both", color=COLORS["grid"], linewidth=1.0, linestyle="--", alpha=0.7)
+    ax.tick_params(axis="both", labelsize=11.2)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.spines["left"].set_color(COLORS["dark"])
+    ax.spines["bottom"].set_color(COLORS["dark"])
+    ax.spines["left"].set_linewidth(1.4)
+    ax.spines["bottom"].set_linewidth(1.4)
 
     fig.text(
         0.995, 0.012,
-        "注：第一轮悲观利润由第二轮热启动日志读取，图中以近似值标示。",
+        f"注：第二轮综合利润下限为95%，实际保留率为"
+        f"{result['stage2']['mean_profit_retention_ratio']:.2%}。",
         ha="right", va="bottom", fontsize=8.5, color="#5C6770",
     )
     save_figure(fig, "q2_risk_return_tradeoff")

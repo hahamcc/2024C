@@ -730,6 +730,11 @@ def main() -> None:
         raise FileNotFoundError(f"缺少预处理工作簿：{INPUT.name}；请先运行 q1_workbook.mjs prepare")
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
+    # Gurobi 会向既有日志追加内容。每次完整求解前清空本问日志，避免后续绘图或
+    # 审计误读上一次运行的热启动目标值。
+    for log_path in (OUTPUT_DIR / "q2_stage1.log", OUTPUT_DIR / "q2_stage2.log"):
+        log_path.unlink(missing_ok=True)
+
     model = Q2Model()
     print(f"变量数：{len(model.model.names):,}；约束数：{len(model.model.constraint_lower):,}")
     print("第一轮：最大化三情景等权综合利润")
@@ -745,6 +750,10 @@ def main() -> None:
     if stage1.x is None:
         raise RuntimeError(f"第一轮未得到可行解：{stage1.message}")
     mean_profit_star = float(model.mean_profit @ stage1.x)
+    stage1_scenario_profits = {
+        scenario: float(model.scenario_profit[scenario] @ stage1.x)
+        for scenario in SCENARIOS
+    }
     print(f"第一轮综合利润：{mean_profit_star:,.2f} 元；状态：{stage1.message}")
 
     floor = model.configure_risk_round(mean_profit_star, args.retention)
@@ -788,6 +797,10 @@ def main() -> None:
         "stage1": {
             **solver_metadata(stage1),
             "mean_profit_yuan": round(mean_profit_star, 4),
+            "scenario_profits_yuan": {
+                scenario: round(value, 4)
+                for scenario, value in stage1_scenario_profits.items()
+            },
         },
         "stage2": {
             **solver_metadata(stage2),
