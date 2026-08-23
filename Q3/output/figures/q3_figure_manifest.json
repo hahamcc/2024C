@@ -1,0 +1,94 @@
+{
+  "artifact": "q3_paper_figures",
+  "generated_at": "2026-08-23T14:58:16",
+  "input_hashes_sha256": {
+    "evaluation_json": "80e850ffa7b0c8dfe95bebc80d06c44fa254f5db626a2840951a2cd73ea07723",
+    "plan_summary_json": "93ba26617d2722b48a6b00bd3a645909c453a5c85a55f57fd3a09f85b650ae9c"
+  },
+  "inputs": {
+    "evaluation_json": "D:\\虚拟C盘\\2024C\\Q3\\output\\q3_final_evaluation_400.json",
+    "plan_summary_json": "D:\\虚拟C盘\\2024C\\Q3\\output\\q3_final_plan_summary.json"
+  },
+  "font": {
+    "font_name": "Microsoft YaHei",
+    "font_path": "C:\\Windows\\Fonts\\msyh.ttc"
+  },
+  "figures": {
+    "profit_distribution_400": {
+      "png": "D:\\虚拟C盘\\2024C\\Q3\\output\\figures\\q3_profit_distribution_400.png",
+      "pdf": "D:\\虚拟C盘\\2024C\\Q3\\output\\figures\\q3_profit_distribution_400.pdf"
+    },
+    "main_crop_area_change": {
+      "png": "D:\\虚拟C盘\\2024C\\Q3\\output\\figures\\q3_group_area_change.png",
+      "pdf": "D:\\虚拟C盘\\2024C\\Q3\\output\\figures\\q3_group_area_change.pdf"
+    }
+  },
+  "unit_conversion": {
+    "profit_wan_yuan": "profit_yuan / 10000",
+    "area_mu": "raw q3_minus_q2_area_mu"
+  },
+  "profit_distribution_validation": {
+    "q2_final": {
+      "record_count": 400,
+      "mean_profit_wan_yuan": 3870.633484950775,
+      "min_profit_wan_yuan": 3825.9829727799997,
+      "max_profit_wan_yuan": 3919.9245226099997
+    },
+    "q3_stage1_mean": {
+      "record_count": 400,
+      "mean_profit_wan_yuan": 3911.035251994301,
+      "min_profit_wan_yuan": 3864.13936381,
+      "max_profit_wan_yuan": 3962.60056774
+    },
+    "q3_stage2_cvar": {
+      "record_count": 400,
+      "mean_profit_wan_yuan": 3909.28398325935,
+      "min_profit_wan_yuan": 3863.23706415,
+      "max_profit_wan_yuan": 3960.2962368900003
+    }
+  },
+  "profit_key_metrics_q3_minus_q2_wan_yuan": {
+    "mean_diff_wan_yuan": 40.40176704,
+    "worst_diff_wan_yuan": 38.15639103,
+    "cvar20_diff_wan_yuan": 36.91197403,
+    "q3_higher_count": 400,
+    "q2_higher_count": 0
+  },
+  "main_crop_area_change_total_mu": [
+    {
+      "crop_id": 6,
+      "crop_name": "小麦",
+      "q3_minus_q2_area_mu": 220.139331
+    },
+    {
+      "crop_id": 1,
+      "crop_name": "黄豆",
+      "q3_minus_q2_area_mu": 94.338234
+    },
+    {
+      "crop_id": 14,
+      "crop_name": "莜麦",
+      "q3_minus_q2_area_mu": 61.519507
+    },
+    {
+      "crop_id": 8,
+      "crop_name": "谷子",
+      "q3_minus_q2_area_mu": -166.247745
+    },
+    {
+      "crop_id": 7,
+      "crop_name": "玉米",
+      "q3_minus_q2_area_mu": -103.267626
+    },
+    {
+      "crop_id": 4,
+      "crop_name": "绿豆",
+      "q3_minus_q2_area_mu": -39.05322
+    },
+    {
+      "crop_id": 9,
+      "crop_name": "高粱",
+      "q3_minus_q2_area_mu": -28.895882
+    }
+  ]
+}
